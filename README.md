@@ -78,7 +78,6 @@ Stops cleanly anytime with:
 .\backend\.venv\Scripts\python.exe -m app.jobs.process_notifications
 .\backend\.venv\Scripts\python.exe -m app.jobs.retry_ai_analyses
 ```
-
 ---
 
 ## Offline AI Training, Benchmarking & Evaluation
