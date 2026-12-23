@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --surface-page: #ffffff;
+  --surface-subtle: #f8fafc;
+  --surface-navy: #0a1e3d;
+  --ink-primary: #0f172a;
+  --ink-secondary: #334155;
+  --brand-blue: #1d4ed8;
+  --border-subtle: #e2e8f0;
+}
+
+@theme inline {
+  --color-background: var(--surface-page);
+  --color-foreground: var(--ink-primary);
+  --color-navy-950: #07152b;
+  --color-navy-900: #0a1e3d;
+  --color-navy-800: #112d57;
+  --color-navy-700: #1a3f75;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Consolas", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+}
+
+@page {
+  size: A4 portrait;
+  margin: 12mm;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .qr-label-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

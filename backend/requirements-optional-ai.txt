@@ -1,0 +1,7 @@
+# Optional Local Multilingual Dense Semantic Embeddings (Phase 6 / Phase 8)
+# Provides Apache-2.0 multilingual sentence embeddings (en + te + mixed code)
+# without any paid API calls once cached locally.
+# If omitted, Campus360 AI automatically and explicitly falls back to local TF-IDF cosine similarity.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.16.0+cpu
+sentence-transformers==6.3.0

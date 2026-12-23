@@ -1,0 +1,106 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: campus360-postgres
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-campus360}
+      POSTGRES_USER: ${POSTGRES_USER:-campus360}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD must be configured}
+    volumes:
+      - campus360_pgdata:/var/lib/postgresql/data
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-campus360} -d ${POSTGRES_DB:-campus360}"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: campus360-redis-prod
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?REDIS_PASSWORD must be configured}"]
+    networks:
+      - internal
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a ${REDIS_PASSWORD} ping"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: campus360-backend-prod
+    environment:
+      APP_ENV: production
+      AUTH_MODE: production
+      PRODUCTION_AUTH_PROVIDER_CONFIGURED: ${PRODUCTION_AUTH_PROVIDER_CONFIGURED:-false}
+      PRODUCTION_AUTH_PROVIDER_NAME: ${PRODUCTION_AUTH_PROVIDER_NAME:-Institutional OIDC}
+      OIDC_ISSUER_URL: ${OIDC_ISSUER_URL:-}
+      OIDC_CLIENT_ID: ${OIDC_CLIENT_ID:-}
+      OIDC_AUDIENCE: ${OIDC_AUDIENCE:-}
+      OIDC_JWKS_URL: ${OIDC_JWKS_URL:-}
+      OIDC_REDIRECT_URI: ${OIDC_REDIRECT_URI:-}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-campus360}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-campus360}
+      UPLOAD_STORAGE_DIR: /app/data/uploads
+      PUBLIC_APP_BASE_URL: ${PUBLIC_APP_BASE_URL:?PUBLIC_APP_BASE_URL HTTPS URL must be configured}
+      CORS_ORIGINS: ${CORS_ORIGINS:?CORS_ORIGINS must be configured}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:?JWT_SECRET_KEY must be >=32 bytes}
+      CSRF_SECRET_KEY: ${CSRF_SECRET_KEY:?CSRF_SECRET_KEY must be >=32 bytes}
+      COOKIE_SECURE: "true"
+      COOKIE_SAMESITE: lax
+      ENABLE_HSTS: "true"
+      RATE_LIMIT_BACKEND: redis
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      RATE_LIMIT_FAIL_CLOSED_ON_REDIS_ERROR: "true"
+      SMTP_ENABLED: ${SMTP_ENABLED:-false}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USERNAME: ${SMTP_USERNAME:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM_EMAIL: ${SMTP_FROM_EMAIL:-}
+      SMTP_USE_TLS: ${SMTP_USE_TLS:-true}
+    volumes:
+      - campus360_uploads:/app/data/uploads
+    networks:
+      - internal
+      - edge
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        BACKEND_INTERNAL_URL: http://backend:8000
+    container_name: campus360-frontend-prod
+    environment:
+      BACKEND_INTERNAL_URL: http://backend:8000
+      ENABLE_HSTS: "true"
+      PUBLIC_APP_BASE_URL: ${PUBLIC_APP_BASE_URL}
+    ports:
+      - "127.0.0.1:3000:3000"
+    networks:
+      - edge
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  campus360_pgdata:
+  campus360_uploads:
+
+networks:
+  internal:
+    internal: true
+  edge:

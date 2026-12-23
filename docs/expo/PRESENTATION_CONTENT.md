@@ -1,0 +1,18 @@
+# Campus360 AI — 16-Slide Technical Presentation Content
+
+1. **Slide 1 — Title & Vision:** *Campus360 AI – QR-Based Online Complaint System ("Scan. Report. Resolve.")* — Connecting Students & College Management without Faculty/Staff portal bloat.
+2. **Slide 2 — Problem Statement:** Unidentified classroom/lab faults, unverified informal texts, duplicate tickets across blocks, zero SLA accountability, and zero feedback loops.
+3. **Slide 3 — System Objectives & Two-Role Constraint:** Strictly `Student` (mobile-first QR reporting & resolution confirmation) and `Management` (triage, department routing, SLA governance, analytics).
+4. **Slide 4 — Physical-to-Digital QR Architecture:** Immutable opaque codes (`FAC-*`), configurable non-localhost `PUBLIC_APP_BASE_URL`, same-origin Next.js proxy keeping FastAPI behind loopback during demos, printable A4 label sheets.
+5. **Slide 5 — End-to-End 10-Step Workflow:** QR Scan -> Auth Redirect -> Locked Location Snapshot -> Optional Evidence Upload -> AI Triage -> Review -> Department Assignment -> Maintenance -> Student Reopen/Confirm -> Analytics.
+6. **Slide 6 — Database Design (`20` ORM Tables, `7` Alembic Migrations):** SQLite dev seamlessly portable to PostgreSQL 16 via `migrate_sqlite_to_postgres.py`, optimistic concurrency `version`, immutable facility snapshots.
+7. **Slide 7 — Authentication & Privacy Architecture:** Two-step roll number + Argon2id PIN (demo) cleanly separated from fail-closed OIDC (prod), HttpOnly JWT + `token_version` + double-submit CSRF, EXIF-stripped Pillow image storage.
+8. **Slide 8 — Complete 8-State Resolution Lifecycle & SLA Engine:** `SUBMITTED -> UNDER_REVIEW -> ASSIGNED -> IN_PROGRESS -> RESOLVED -> CLOSED / REOPENED / REJECTED`, idempotent escalations, separate internal vs student notes.
+9. **Slide 9 — Multilingual Local CPU AI Architecture:** 100% offline/CPU `backend/app/ai/` 10-node orchestrator; preserves Telugu Unicode (`\u0c00-\u0c7f`) + Romanized Telugu (`"Lab lo wifi work avvatledu"`).
+10. **Slide 10 — Classification, Priority & Deterministic Safety Guardrails:** Model selection (`LogisticRegression` + `CalibratedLinearSVC`), synthetic benchmark comparison (`61.96%` held-out test, `80.83%` independent, `86.11%` locked final eval), non-overridable safety escalation floor.
+11. **Slide 11 — Semantic Duplicate Detection & Engineering Trade-Off:** Dense `paraphrase-multilingual-MiniLM-L12-v2` (`0.9375` F1 at `0.60`, `25.8ms` p50, `+985 MB` RAM) vs TF-IDF fallback (`0.7852` F1 at `0.28`, `2.38ms` p50, `~164 MB` total RAM), strictly non-destructive linking.
+12. **Slide 12 — Explainable AI & Confidence Gating:** Token weight attribution (`TF-IDF * coef`), verbatim extractive summary, `"Manual review recommended"` gate (`35.42%` subset at `100%` selective synthetic accuracy), human override audit (`AIReviewFeedback`).
+13. **Slide 13 — Analytics & Campus Infrastructure Intelligence:** 15 real DB KPIs, 10 interactive Recharts visualizations, multi-filter + custom/academic period ranges, rule-based Campus Health (`Good`, `Attention Required`, `High Maintenance Workload`).
+14. **Slide 14 — Notifications, Optional Email & Privacy-Safe Reporting:** Deduplicated Student/Management bells, `simulated_dev`/TLS SMTP outbox, 8 CSV/XLSX/PDF exports excluding PII/sensitive tickets with spreadsheet formula neutralization.
+15. **Slide 15 — Verification & Deployment Readiness:** Automated Phases 1–8 `pytest`, `tsc`/`eslint`/`next build`, Chromium Desktop + Mobile E2E tests, Docker Compose dev/prod setups, and Windows Expo scripts.
+16. **Slide 16 — Limitations & Roadmap:** Synthetic vs live college dataset disclosure, QR non-GPS honesty, pending on-site physical smartphone scan & live institutional OIDC integration.

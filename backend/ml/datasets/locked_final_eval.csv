@@ -1,0 +1,73 @@
+complaint_id,title,description,category,priority,language,scenario_group,split,data_source
+LOCKED-0001,Flickering ballast in tutorial alcove,Overhead fluorescent tube buzzes loudly near corner seats during morning classes.,Electrical,LOW,en,locked_sg_001,locked_final,synthetic_locked_final_eval
+LOCKED-0002,UPS battery beeping in control rack,Backup UPS unit emits continuous overload beep whenever room projector runs.,Electrical,HIGH,en,locked_sg_002,locked_final,synthetic_locked_final_eval
+LOCKED-0003,Burnt insulation smell behind podium board,Accompanied by faint sparks when toggling the main smart-board breaker.,Electrical,CRITICAL,en,locked_sg_003,locked_final,synthetic_locked_final_eval
+LOCKED-0004,స్విచ్ బోర్డు నుండి వేడి వస్తోంది,లెక్చర్ హాల్ గోడపై ఉన్న పవర్ సాకెట్ తాకితే కాలిపోయేంత వేడిగా ఉంది.,Electrical,CRITICAL,te,locked_sg_004,locked_final,synthetic_locked_final_eval
+LOCKED-0005,Corridor exhaust fan jam ayindi,Side hallway ceiling switch on chesina fan asalu tiragatledu.,Electrical,MEDIUM,te_rom,locked_sg_005,locked_final,synthetic_locked_final_eval
+LOCKED-0006,Main hall lo dimmer switch loose ga undi,Stage left spotlight flickering avtundi and bulb heat ekkuva ayindi.,Electrical,MEDIUM,mixed,locked_sg_006,locked_final,synthetic_locked_final_eval
+LOCKED-0007,Slow DNS resolution on lab terminals,Browser pages take forty seconds to resolve campus portal assets.,IT and Internet,LOW,en,locked_sg_007,locked_final,synthetic_locked_final_eval
+LOCKED-0008,Smart podium touchscreen uncalibrated,Stylus taps register three inches away from classroom display menus.,IT and Internet,MEDIUM,en,locked_sg_008,locked_final,synthetic_locked_final_eval
+LOCKED-0009,Floor switch stack offline before lab exam,All forty workstations in coding block show unplugged Ethernet status.,IT and Internet,HIGH,en,locked_sg_009,locked_final,synthetic_locked_final_eval
+LOCKED-0010,కంప్యూటర్ ల్యాబ్‌లో వైఫై సిగ్నల్ రావడం లేదు,మొత్తం సెక్షన్ విద్యార్థుల లాగిన్ ఆగిపోయింది మరియు రోటర్ ఆఫ్‌లో ఉంది.,IT and Internet,HIGH,te,locked_sg_010,locked_final,synthetic_locked_final_eval
+LOCKED-0011,Classroom lo projector VGA cable panicheyatledu,Laptop connect chesina screen display no signal chupistondi.,IT and Internet,MEDIUM,te_rom,locked_sg_011,locked_final,synthetic_locked_final_eval
+LOCKED-0012,Lab lo network cable cut ayindi,Rack back side ethernet port sparks lekunda disconnect avtundi.,IT and Internet,HIGH,mixed,locked_sg_012,locked_final,synthetic_locked_final_eval
+LOCKED-0013,Vernier caliper zero error minor adjustment,Scale alignment needs routine calibration screw tightening before practicals.,Laboratory Equipment,LOW,en,locked_sg_013,locked_final,synthetic_locked_final_eval
+LOCKED-0014,Oscilloscope channel B probe distorted,Waveform trace drifts continuously making signal period measurement inaccurate.,Laboratory Equipment,MEDIUM,en,locked_sg_014,locked_final,synthetic_locked_final_eval
+LOCKED-0015,Fume hood suction motor stopped,Exhaust blower inside organic synthesis bay fails during acid ventilation.,Laboratory Equipment,CRITICAL,en,locked_sg_015,locked_final,synthetic_locked_final_eval
+LOCKED-0016,కెమిస్ట్రీ ల్యాబ్ గ్యాస్ వాల్వ్ లీక్ అవుతోంది,బర్నర్ పైప్ దగ్గర గ్యాస్ వాసన తీవ్రంగా వస్తోంది వెంటనే తనిఖీ చేయాలి.,Laboratory Equipment,CRITICAL,te,locked_sg_016,locked_final,synthetic_locked_final_eval
+LOCKED-0017,Physics lab lo voltmeter needle stuck ayindi,Meter zero reading daggaraki tirigi ravatledu.,Laboratory Equipment,MEDIUM,te_rom,locked_sg_017,locked_final,synthetic_locked_final_eval
+LOCKED-0018,Microbiology lab centrifuge lid lock work avvatledu,Rotor spin start chestunte vibration ekkuva vastondi.,Laboratory Equipment,HIGH,mixed,locked_sg_018,locked_final,synthetic_locked_final_eval
+LOCKED-0019,Cooler drain tray slightly slow,Excess water drains slowly from stainless drip grate near hallway cooler.,Water Supply,LOW,en,locked_sg_019,locked_final,synthetic_locked_final_eval
+LOCKED-0020,RO dispenser tap handle broken,Drinking water spout turns freely without opening cold water flow.,Water Supply,MEDIUM,en,locked_sg_020,locked_final,synthetic_locked_final_eval
+LOCKED-0021,Overhead storage tank overflowing down staircase,Continuous flood down third-floor landing creating slipping hazard near steps.,Water Supply,HIGH,en,locked_sg_021,locked_final,synthetic_locked_final_eval
+LOCKED-0022,తాగునీటి కూలర్ దగ్గర పైప్ పగిలి నీరు కారుతోంది,హాలు అంతా నీరు నిండి విద్యార్థులు జారిపడే ప్రమాదం ఉంది.,Water Supply,HIGH,te,locked_sg_022,locked_final,synthetic_locked_final_eval
+LOCKED-0023,Second floor cooler lo cold water ravatledu,Drinking tap press chesina asalu neellu ravatledu.,Water Supply,MEDIUM,te_rom,locked_sg_023,locked_final,synthetic_locked_final_eval
+LOCKED-0024,Bathroom overhead pipeline burst ayindi,Continuous water leakage tho passage motham wet ayipoyindi.,Water Supply,HIGH,mixed,locked_sg_024,locked_final,synthetic_locked_final_eval
+LOCKED-0025,Notice board paper scraps uncollected,Shredded event flyers left beside corridor waste bin after yesterday session.,Cleanliness and Sanitation,LOW,en,locked_sg_025,locked_final,synthetic_locked_final_eval
+LOCKED-0026,Restroom floor wet and soap dispenser empty,Liquid soap cartridges depleted across three cubicles and mopped grime remains.,Cleanliness and Sanitation,MEDIUM,en,locked_sg_026,locked_final,synthetic_locked_final_eval
+LOCKED-0027,Blocked sewage drain overflowing foul odor,Stagnant murky water backing up outside ground-floor restroom entrance.,Cleanliness and Sanitation,HIGH,en,locked_sg_027,locked_final,synthetic_locked_final_eval
+LOCKED-0028,వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి దుర్వాసన వస్తోంది,లోపల నీరు నిలిచి విద్యార్థులు ఉపయోగించలేకపోతున్నారు.,Cleanliness and Sanitation,HIGH,te,locked_sg_028,locked_final,synthetic_locked_final_eval
+LOCKED-0029,Classroom benches dhooli ga unnayi,Morning class mundu sweep cheyadam ledu and dustbin nindi poyindi.,Cleanliness and Sanitation,MEDIUM,te_rom,locked_sg_029,locked_final,synthetic_locked_final_eval
+LOCKED-0030,Corridor washbasin lo drain block ayindi,Soap water outside overflow avtundi smell chala bad ga undi.,Cleanliness and Sanitation,MEDIUM,mixed,locked_sg_030,locked_final,synthetic_locked_final_eval
+LOCKED-0031,Loose rubber cap on stool leg,One lab drafting stool wobbles slightly due to missing plastic floor glide.,Classroom Furniture,LOW,en,locked_sg_031,locked_final,synthetic_locked_final_eval
+LOCKED-0032,Broken foldable tablet arm on desk,Writing pad bracket snapped off lecture chair in fourth row.,Classroom Furniture,MEDIUM,en,locked_sg_032,locked_final,synthetic_locked_final_eval
+LOCKED-0033,Collapsed steel podium frame injuring knee edge,Rusty welded desk leg buckled sharply leaving jagged metal shard sticking outward.,Classroom Furniture,HIGH,en,locked_sg_033,locked_final,synthetic_locked_final_eval
+LOCKED-0034,తరగతి గది బెంచ్ బోల్ట్ విరిగిపోయింది,కూర్చున్న విద్యార్థులు పడిపోయే ప్రమాదం ఉంది బెంచ్ ఫ్రేమ్ వంగిపోయింది.,Classroom Furniture,HIGH,te,locked_sg_034,locked_final,synthetic_locked_final_eval
+LOCKED-0035,Third row chair back support virigipoyindi,Wooden bench screw loose ayyi sound vastondi.,Classroom Furniture,MEDIUM,te_rom,locked_sg_035,locked_final,synthetic_locked_final_eval
+LOCKED-0036,Lecturer podium desk hinge broken ayindi,Chalk drawer slide avvatledu and corner edge sharp ga undi.,Classroom Furniture,MEDIUM,mixed,locked_sg_036,locked_final,synthetic_locked_final_eval
+LOCKED-0037,Peeling matte paint near notice wall,Small patch of emulsion paint flaking behind student circular board.,Infrastructure,LOW,en,locked_sg_037,locked_final,synthetic_locked_final_eval
+LOCKED-0038,Main entrance door closer hydraulic leaking,Heavy timber door slams loudly because overhead hydraulic arm lost oil.,Infrastructure,MEDIUM,en,locked_sg_038,locked_final,synthetic_locked_final_eval
+LOCKED-0039,Deep concrete plaster spalling ceiling beam,Large chunks of roof plaster crumbling above back desks creating fall danger.,Infrastructure,CRITICAL,en,locked_sg_039,locked_final,synthetic_locked_final_eval
+LOCKED-0040,పైకప్పు ప్లాస్టర్ పెచ్చులు ఊడి కింద పడుతున్నాయి,తరగతి గది మధ్యలో సిమెంట్ ముక్కలు పడి విద్యార్థులకు ప్రమాదంగా ఉంది.,Infrastructure,CRITICAL,te,locked_sg_040,locked_final,synthetic_locked_final_eval
+LOCKED-0041,Window glass frame lock panicheyatledu,Heavy wind lo window rattle ayyi door latch break ayindi.,Infrastructure,MEDIUM,te_rom,locked_sg_041,locked_final,synthetic_locked_final_eval
+LOCKED-0042,Corridor ceiling tile sag avtundi,Rainwater seepage valla wall cracks clear ga kanipistunnayi.,Infrastructure,HIGH,mixed,locked_sg_042,locked_final,synthetic_locked_final_eval
+LOCKED-0043,Menu board chalk pricing smudged,Daily snack rate board needs clearer price markers near token counter.,Canteen,LOW,en,locked_sg_043,locked_final,synthetic_locked_final_eval
+LOCKED-0044,Handwash tap near dining tables stuck,Customer sink near canteen exit drips continuously without proper shutoff.,Canteen,MEDIUM,en,locked_sg_044,locked_final,synthetic_locked_final_eval
+LOCKED-0045,Under-cooked spoiled curry served at lunch,Multiple students noticed sour smell in afternoon tray meal.,Canteen,HIGH,en,locked_sg_045,locked_final,synthetic_locked_final_eval
+LOCKED-0046,క్యాంటీన్ వంటగది దగ్గర గ్యాస్ సిలిండర్ వాసన వస్తోంది,స్టవ్ కనెక్షన్ లీక్ అవుతున్నట్లు అనుమానం వెంటనే తనిఖీ చేయాలి.,Canteen,CRITICAL,te,locked_sg_046,locked_final,synthetic_locked_final_eval
+LOCKED-0047,Canteen drinking water glass stand neat ga ledu,Dining tables clean cheyatledu and stale food smell vastondi.,Canteen,MEDIUM,te_rom,locked_sg_047,locked_final,synthetic_locked_final_eval
+LOCKED-0048,Mess tray washing area lo drainage overflow avtundi,Canteen food billing counter daggariki water spread avtundi.,Canteen,HIGH,mixed,locked_sg_048,locked_final,synthetic_locked_final_eval
+LOCKED-0049,Warden notice board pin missing,Dormitory bulletin clip broke in B-wing ground foyer.,Hostel,LOW,en,locked_sg_049,locked_final,synthetic_locked_final_eval
+LOCKED-0050,Hostel room window mesh torn,Mosquito screen ripped in second-floor east room allowing insects inside.,Hostel,MEDIUM,en,locked_sg_050,locked_final,synthetic_locked_final_eval
+LOCKED-0051,Hostel mess water boiler tripping earth leakage,Geyser casing gives mild tingle when touched in hostel bathroom wing.,Hostel,CRITICAL,en,locked_sg_051,locked_final,synthetic_locked_final_eval
+LOCKED-0052,హాస్టల్ గదిలో సీలింగ్ ఫ్యాన్ వైర్లు బయటపడ్డాయి,రాత్రి వేళలో స్పార్క్స్ వచ్చి కరెంట్ షాక్ ప్రమాదం ఉంది.,Hostel,CRITICAL,te,locked_sg_052,locked_final,synthetic_locked_final_eval
+LOCKED-0053,Hostel corridor lo street light work avvatledu,Night time hostel gate nundi block ki velladaniki dark ga undi.,Hostel,HIGH,te_rom,locked_sg_053,locked_final,synthetic_locked_final_eval
+LOCKED-0054,Dormitory 305 lo mattress and locker lock broken ayindi,Hostel bathroom tap kooda continuous drip avtundi.,Hostel,MEDIUM,mixed,locked_sg_054,locked_final,synthetic_locked_final_eval
+LOCKED-0055,Silent reading zone signage faded,Desk Quiet Study laminated sticker peeling off reference bay.,Library,LOW,en,locked_sg_055,locked_final,synthetic_locked_final_eval
+LOCKED-0056,OPAC catalog kiosk frozen on search screen,Students cannot look up textbook shelf call numbers at central terminal.,Library,MEDIUM,en,locked_sg_056,locked_final,synthetic_locked_final_eval
+LOCKED-0057,Book return scanner offline delaying circulation,Barcode reader fails to clear overdue student returns at circulation counter.,Library,HIGH,en,locked_sg_057,locked_final,synthetic_locked_final_eval
+LOCKED-0058,గ్రంథాలయ రీడింగ్ హాల్‌లో పుస్తకాల రాక్ వంగిపోయింది,భారీ రిఫరెన్స్ పుస్తకాల బరువుతో షెల్ఫ్ పడిపోయే స్థితిలో ఉంది.,Library,HIGH,te,locked_sg_058,locked_final,synthetic_locked_final_eval
+LOCKED-0059,Library reading room lo study lamp and AC work avvatledu,Digital library journal computer login error chupistondi.,Library,MEDIUM,te_rom,locked_sg_059,locked_final,synthetic_locked_final_eval
+LOCKED-0060,Reference section lo barcode book issue scanner fail ayindi,E-library PC hang avtundi and study cubicles lo lights ledu.,Library,MEDIUM,mixed,locked_sg_060,locked_final,synthetic_locked_final_eval
+LOCKED-0061,Perimeter gate reflective stripe faded,Entry barrier warning tape needs fresh reflective strip at dusk.,Safety and Security,LOW,en,locked_sg_061,locked_final,synthetic_locked_final_eval
+LOCKED-0062,Broken CCTV camera housing near bike stand,Dome camera tilted downward facing wall instead of parking lane.,Safety and Security,HIGH,en,locked_sg_062,locked_final,synthetic_locked_final_eval
+LOCKED-0063,Verbal harassment and intimidation near bus bay,Unknown outsiders threatening students exiting evening library hours.,Safety and Security,CRITICAL,en,locked_sg_063,locked_final,synthetic_locked_final_eval
+LOCKED-0064,రాత్రిపూట హాస్టల్ మార్గంలో వేధింపులు మరియు బెదిరింపులు,సెక్యూరిటీ గార్డు లేకపోవడంతో విద్యార్థులు భయాందోళనకు గురవుతున్నారు.,Safety and Security,CRITICAL,te,locked_sg_064,locked_final,synthetic_locked_final_eval
+LOCKED-0065,Main gate back road lo CCTV panicheyatledu and fire extinguisher expired,Evening walk students ki unsafe ga undi urgent security patrol kavali.,Safety and Security,HIGH,te_rom,locked_sg_065,locked_final,synthetic_locked_final_eval
+LOCKED-0066,Parking exit lo unauthorized bike riders harassment chestunnaru,Emergency alarm bell button response ravatledu immediate help kavali.,Safety and Security,CRITICAL,mixed,locked_sg_066,locked_final,synthetic_locked_final_eval
+LOCKED-0067,Lost and found counter hours unclear,Schedule poster on inquiry window outdated for semester break.,Other,LOW,en,locked_sg_067,locked_final,synthetic_locked_final_eval
+LOCKED-0068,Campus shuttle timetable missing at shelter,Waiting bench lacks departure schedule placard.,Other,MEDIUM,en,locked_sg_068,locked_final,synthetic_locked_final_eval
+LOCKED-0069,Main notice board fallen blocking wheelchair ramp,Heavy wooden display easel toppled across accessibility ramp at main entrance.,Other,HIGH,en,locked_sg_069,locked_final,synthetic_locked_final_eval
+LOCKED-0070,క్యాంపస్ బస్సు షెల్టర్ బోర్డు కింద పడి దారి మూసుకుపోయింది,విద్యార్థుల రాకపోకలకు తీవ్ర అంతరాయం కలుగుతోంది.,Other,HIGH,te,locked_sg_070,locked_final,synthetic_locked_final_eval
+LOCKED-0071,Sports locker key counter daggara form desk arrangement ledu,Student helpdesk inquiry counter empty ga undi evaru respond avvatledu.,Other,MEDIUM,te_rom,locked_sg_071,locked_final,synthetic_locked_final_eval
+LOCKED-0072,Campus cycle stand token slip machine paper out ayindi,General inquiry counter window open chesi evaru leru.,Other,LOW,mixed,locked_sg_072,locked_final,synthetic_locked_final_eval

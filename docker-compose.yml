@@ -1,0 +1,61 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: campus360-backend
+    environment:
+      APP_ENV: development
+      AUTH_MODE: demo
+      DATABASE_URL: sqlite:////app/data/campus360.db
+      UPLOAD_STORAGE_DIR: /app/data/uploads
+      PUBLIC_APP_BASE_URL: ${PUBLIC_APP_BASE_URL:-http://localhost:3000}
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-dev-local-container-jwt-secret-change-in-production-32chars}
+      CSRF_SECRET_KEY: ${CSRF_SECRET_KEY:-dev-local-container-csrf-secret-change-in-production-32chars}
+      CORS_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      SEED_DEV_MANAGEMENT_EMAIL: ${SEED_DEV_MANAGEMENT_EMAIL:-admin.dev@demo.campus360.edu}
+      SEED_DEV_MANAGEMENT_USERNAME: ${SEED_DEV_MANAGEMENT_USERNAME:-campus_admin}
+      SEED_DEV_MANAGEMENT_PASSWORD: ${SEED_DEV_MANAGEMENT_PASSWORD:?Set SEED_DEV_MANAGEMENT_PASSWORD in root .env or shell before compose up}
+      SEED_DEV_STUDENT_DEFAULT_PIN: ${SEED_DEV_STUDENT_DEFAULT_PIN:-246810}
+      RATE_LIMIT_BACKEND: ${RATE_LIMIT_BACKEND:-memory}
+      REDIS_URL: redis://redis:6379/0
+      AI_ALLOW_LOCAL_EMBEDDINGS: "false"
+    volumes:
+      - campus360_data:/app/data
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        BACKEND_INTERNAL_URL: http://backend:8000
+    container_name: campus360-frontend
+    environment:
+      BACKEND_INTERNAL_URL: http://backend:8000
+      NEXT_PUBLIC_PUBLIC_APP_BASE_URL: ${PUBLIC_APP_BASE_URL:-http://localhost:3000}
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: campus360-redis
+    command: ["redis-server", "--appendonly", "no"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+    restart: unless-stopped
+
+volumes:
+  campus360_data:

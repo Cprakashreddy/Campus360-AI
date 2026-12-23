@@ -1,0 +1,241 @@
+complaint_id,title,description,category,priority,language,scenario_group,data_source
+IND-00001,Breaker panel humming loudly,Distribution box in corridor keeps buzzing loudly and smells hot after afternoon load.,Electrical,CRITICAL,en,ind_1,c360-synth-2026.1_synthetic_independent_eval
+IND-00002,Breaker panel humming loudly,Distribution box in corridor keeps buzzing loudly and smells hot after afternoon load. Kindly prioritize check.,Electrical,CRITICAL,en,ind_2,c360-synth-2026.1_synthetic_independent_eval
+IND-00003,Breaker panel humming loudly,Distribution box in corridor keeps buzzing loudly and smells hot after afternoon load. Observed right now.,Electrical,CRITICAL,en,ind_3,c360-synth-2026.1_synthetic_independent_eval
+IND-00004,Breaker panel humming loudly,Distribution box in corridor keeps buzzing loudly and smells hot after afternoon load. Reported for review.,Electrical,CRITICAL,en,ind_4,c360-synth-2026.1_synthetic_independent_eval
+IND-00005,AC vents blowing warm draft,Lecture room overhead cassette split AC runs fan only with zero cooling.,Electrical,HIGH,en,ind_5,c360-synth-2026.1_synthetic_independent_eval
+IND-00006,AC vents blowing warm draft,Lecture room overhead cassette split AC runs fan only with zero cooling. Kindly prioritize check.,Electrical,HIGH,en,ind_6,c360-synth-2026.1_synthetic_independent_eval
+IND-00007,AC vents blowing warm draft,Lecture room overhead cassette split AC runs fan only with zero cooling. Observed right now.,Electrical,HIGH,en,ind_7,c360-synth-2026.1_synthetic_independent_eval
+IND-00008,AC vents blowing warm draft,Lecture room overhead cassette split AC runs fan only with zero cooling. Reported for review.,Electrical,HIGH,en,ind_8,c360-synth-2026.1_synthetic_independent_eval
+IND-00009,ఫ్యాన్ బ్లేడ్లు వంగి శబ్దం,గదిలోని మూడవ ఫ్యాన్ విపరీతంగా వణుకుతూ పెద్ద శబ్దం చేస్తోంది.,Electrical,HIGH,te,ind_9,c360-synth-2026.1_synthetic_independent_eval
+IND-00010,ఫ్యాన్ బ్లేడ్లు వంగి శబ్దం,గదిలోని మూడవ ఫ్యాన్ విపరీతంగా వణుకుతూ పెద్ద శబ్దం చేస్తోంది.,Electrical,HIGH,te,ind_10,c360-synth-2026.1_synthetic_independent_eval
+IND-00011,ఫ్యాన్ బ్లేడ్లు వంగి శబ్దం,గదిలోని మూడవ ఫ్యాన్ విపరీతంగా వణుకుతూ పెద్ద శబ్దం చేస్తోంది.,Electrical,HIGH,te,ind_11,c360-synth-2026.1_synthetic_independent_eval
+IND-00012,ఫ్యాన్ బ్లేడ్లు వంగి శబ్దం,గదిలోని మూడవ ఫ్యాన్ విపరీతంగా వణుకుతూ పెద్ద శబ్దం చేస్తోంది.,Electrical,HIGH,te,ind_12,c360-synth-2026.1_synthetic_independent_eval
+IND-00013,Light dimmer knob unresponsive,Side sconce dimmer dial spins freely while light stays dimly lit.,Electrical,LOW,en,ind_13,c360-synth-2026.1_synthetic_independent_eval
+IND-00014,Light dimmer knob unresponsive,Side sconce dimmer dial spins freely while light stays dimly lit. Kindly prioritize check.,Electrical,LOW,en,ind_14,c360-synth-2026.1_synthetic_independent_eval
+IND-00015,Light dimmer knob unresponsive,Side sconce dimmer dial spins freely while light stays dimly lit. Observed right now.,Electrical,LOW,en,ind_15,c360-synth-2026.1_synthetic_independent_eval
+IND-00016,Light dimmer knob unresponsive,Side sconce dimmer dial spins freely while light stays dimly lit. Reported for review.,Electrical,LOW,en,ind_16,c360-synth-2026.1_synthetic_independent_eval
+IND-00017,Switchboard deggara shock threat,Plug point loose wire bayata vachi sparks kanipistunnayi.,Electrical,CRITICAL,mixed,ind_17,c360-synth-2026.1_synthetic_independent_eval
+IND-00018,Switchboard deggara shock threat,Plug point loose wire bayata vachi sparks kanipistunnayi.,Electrical,CRITICAL,mixed,ind_18,c360-synth-2026.1_synthetic_independent_eval
+IND-00019,Switchboard deggara shock threat,Plug point loose wire bayata vachi sparks kanipistunnayi.,Electrical,CRITICAL,mixed,ind_19,c360-synth-2026.1_synthetic_independent_eval
+IND-00020,Switchboard deggara shock threat,Plug point loose wire bayata vachi sparks kanipistunnayi.,Electrical,CRITICAL,mixed,ind_20,c360-synth-2026.1_synthetic_independent_eval
+IND-00021,Eduroam authentication timing out,Campus wireless portal fails TLS handshake across entire computer wing.,IT and Internet,HIGH,en,ind_21,c360-synth-2026.1_synthetic_independent_eval
+IND-00022,Eduroam authentication timing out,Campus wireless portal fails TLS handshake across entire computer wing. Kindly prioritize check.,IT and Internet,HIGH,en,ind_22,c360-synth-2026.1_synthetic_independent_eval
+IND-00023,Eduroam authentication timing out,Campus wireless portal fails TLS handshake across entire computer wing. Observed right now.,IT and Internet,HIGH,en,ind_23,c360-synth-2026.1_synthetic_independent_eval
+IND-00024,Eduroam authentication timing out,Campus wireless portal fails TLS handshake across entire computer wing. Reported for review.,IT and Internet,HIGH,en,ind_24,c360-synth-2026.1_synthetic_independent_eval
+IND-00025,Projector remote batteries dead,Podium projector cannot toggle source without manual ladder access.,IT and Internet,LOW,en,ind_25,c360-synth-2026.1_synthetic_independent_eval
+IND-00026,Projector remote batteries dead,Podium projector cannot toggle source without manual ladder access. Kindly prioritize check.,IT and Internet,LOW,en,ind_26,c360-synth-2026.1_synthetic_independent_eval
+IND-00027,Projector remote batteries dead,Podium projector cannot toggle source without manual ladder access. Observed right now.,IT and Internet,LOW,en,ind_27,c360-synth-2026.1_synthetic_independent_eval
+IND-00028,Projector remote batteries dead,Podium projector cannot toggle source without manual ladder access. Reported for review.,IT and Internet,LOW,en,ind_28,c360-synth-2026.1_synthetic_independent_eval
+IND-00029,ల్యాబ్ ఇంటర్నెట్ కనెక్షన్ లేదు,ప్రయోగశాలలోని అన్ని కంప్యూటర్లలో నెట్ పనిచేయకపోవడంతో ప్రోగ్రామింగ్ పరీక్ష ఆగింది.,IT and Internet,HIGH,te,ind_29,c360-synth-2026.1_synthetic_independent_eval
+IND-00030,ల్యాబ్ ఇంటర్నెట్ కనెక్షన్ లేదు,ప్రయోగశాలలోని అన్ని కంప్యూటర్లలో నెట్ పనిచేయకపోవడంతో ప్రోగ్రామింగ్ పరీక్ష ఆగింది.,IT and Internet,HIGH,te,ind_30,c360-synth-2026.1_synthetic_independent_eval
+IND-00031,ల్యాబ్ ఇంటర్నెట్ కనెక్షన్ లేదు,ప్రయోగశాలలోని అన్ని కంప్యూటర్లలో నెట్ పనిచేయకపోవడంతో ప్రోగ్రామింగ్ పరీక్ష ఆగింది.,IT and Internet,HIGH,te,ind_31,c360-synth-2026.1_synthetic_independent_eval
+IND-00032,ల్యాబ్ ఇంటర్నెట్ కనెక్షన్ లేదు,ప్రయోగశాలలోని అన్ని కంప్యూటర్లలో నెట్ పనిచేయకపోవడంతో ప్రోగ్రామింగ్ పరీక్ష ఆగింది.,IT and Internet,HIGH,te,ind_32,c360-synth-2026.1_synthetic_independent_eval
+IND-00033,PC cabinet smoke and burning smell,Server tower rear PSU started smoking with short circuit beep.,IT and Internet,CRITICAL,en,ind_33,c360-synth-2026.1_synthetic_independent_eval
+IND-00034,PC cabinet smoke and burning smell,Server tower rear PSU started smoking with short circuit beep. Kindly prioritize check.,IT and Internet,CRITICAL,en,ind_34,c360-synth-2026.1_synthetic_independent_eval
+IND-00035,PC cabinet smoke and burning smell,Server tower rear PSU started smoking with short circuit beep. Observed right now.,IT and Internet,CRITICAL,en,ind_35,c360-synth-2026.1_synthetic_independent_eval
+IND-00036,PC cabinet smoke and burning smell,Server tower rear PSU started smoking with short circuit beep. Reported for review.,IT and Internet,CRITICAL,en,ind_36,c360-synth-2026.1_synthetic_independent_eval
+IND-00037,Classroom lo smartboard display blank,HDMI cord pettina screen ravatledu cable port check cheyandi.,IT and Internet,MEDIUM,te_rom,ind_37,c360-synth-2026.1_synthetic_independent_eval
+IND-00038,Classroom lo smartboard display blank,HDMI cord pettina screen ravatledu cable port check cheyandi.,IT and Internet,MEDIUM,te_rom,ind_38,c360-synth-2026.1_synthetic_independent_eval
+IND-00039,Classroom lo smartboard display blank,HDMI cord pettina screen ravatledu cable port check cheyandi.,IT and Internet,MEDIUM,te_rom,ind_39,c360-synth-2026.1_synthetic_independent_eval
+IND-00040,Classroom lo smartboard display blank,HDMI cord pettina screen ravatledu cable port check cheyandi.,IT and Internet,MEDIUM,te_rom,ind_40,c360-synth-2026.1_synthetic_independent_eval
+IND-00041,Spectrometer prism dial jammed,Optics bench goniometer vernier wheel locked at 45 degrees.,Laboratory Equipment,MEDIUM,en,ind_41,c360-synth-2026.1_synthetic_independent_eval
+IND-00042,Spectrometer prism dial jammed,Optics bench goniometer vernier wheel locked at 45 degrees. Kindly prioritize check.,Laboratory Equipment,MEDIUM,en,ind_42,c360-synth-2026.1_synthetic_independent_eval
+IND-00043,Spectrometer prism dial jammed,Optics bench goniometer vernier wheel locked at 45 degrees. Observed right now.,Laboratory Equipment,MEDIUM,en,ind_43,c360-synth-2026.1_synthetic_independent_eval
+IND-00044,Spectrometer prism dial jammed,Optics bench goniometer vernier wheel locked at 45 degrees. Reported for review.,Laboratory Equipment,MEDIUM,en,ind_44,c360-synth-2026.1_synthetic_independent_eval
+IND-00045,Pressure vessel valve hissing gas,Autoclave steam relief gauge leaking pressurized vapor near operator.,Laboratory Equipment,CRITICAL,en,ind_45,c360-synth-2026.1_synthetic_independent_eval
+IND-00046,Pressure vessel valve hissing gas,Autoclave steam relief gauge leaking pressurized vapor near operator. Kindly prioritize check.,Laboratory Equipment,CRITICAL,en,ind_46,c360-synth-2026.1_synthetic_independent_eval
+IND-00047,Pressure vessel valve hissing gas,Autoclave steam relief gauge leaking pressurized vapor near operator. Observed right now.,Laboratory Equipment,CRITICAL,en,ind_47,c360-synth-2026.1_synthetic_independent_eval
+IND-00048,Pressure vessel valve hissing gas,Autoclave steam relief gauge leaking pressurized vapor near operator. Reported for review.,Laboratory Equipment,CRITICAL,en,ind_48,c360-synth-2026.1_synthetic_independent_eval
+IND-00049,మైక్రోస్కోప్ లెన్స్ పగిలింది,బయాలజీ ల్యాబ్ మైక్రోస్కోప్ ఐపీస్ గ్లాస్ పగిలి ప్రయోగం చేయలేకపోతున్నాము.,Laboratory Equipment,HIGH,te,ind_49,c360-synth-2026.1_synthetic_independent_eval
+IND-00050,మైక్రోస్కోప్ లెన్స్ పగిలింది,బయాలజీ ల్యాబ్ మైక్రోస్కోప్ ఐపీస్ గ్లాస్ పగిలి ప్రయోగం చేయలేకపోతున్నాము.,Laboratory Equipment,HIGH,te,ind_50,c360-synth-2026.1_synthetic_independent_eval
+IND-00051,మైక్రోస్కోప్ లెన్స్ పగిలింది,బయాలజీ ల్యాబ్ మైక్రోస్కోప్ ఐపీస్ గ్లాస్ పగిలి ప్రయోగం చేయలేకపోతున్నాము.,Laboratory Equipment,HIGH,te,ind_51,c360-synth-2026.1_synthetic_independent_eval
+IND-00052,మైక్రోస్కోప్ లెన్స్ పగిలింది,బయాలజీ ల్యాబ్ మైక్రోస్కోప్ ఐపీస్ గ్లాస్ పగిలి ప్రయోగం చేయలేకపోతున్నాము.,Laboratory Equipment,HIGH,te,ind_52,c360-synth-2026.1_synthetic_independent_eval
+IND-00053,Vernier caliper jaw tip bent,Spare caliper #9 does not zero cleanly on jaw close.,Laboratory Equipment,LOW,en,ind_53,c360-synth-2026.1_synthetic_independent_eval
+IND-00054,Vernier caliper jaw tip bent,Spare caliper #9 does not zero cleanly on jaw close. Kindly prioritize check.,Laboratory Equipment,LOW,en,ind_54,c360-synth-2026.1_synthetic_independent_eval
+IND-00055,Vernier caliper jaw tip bent,Spare caliper #9 does not zero cleanly on jaw close. Observed right now.,Laboratory Equipment,LOW,en,ind_55,c360-synth-2026.1_synthetic_independent_eval
+IND-00056,Vernier caliper jaw tip bent,Spare caliper #9 does not zero cleanly on jaw close. Reported for review.,Laboratory Equipment,LOW,en,ind_56,c360-synth-2026.1_synthetic_independent_eval
+IND-00057,Fume hood motor trip avthondi,Chemical solvent vapors room lo vasthunnayi suction off undi.,Laboratory Equipment,HIGH,mixed,ind_57,c360-synth-2026.1_synthetic_independent_eval
+IND-00058,Fume hood motor trip avthondi,Chemical solvent vapors room lo vasthunnayi suction off undi.,Laboratory Equipment,HIGH,mixed,ind_58,c360-synth-2026.1_synthetic_independent_eval
+IND-00059,Fume hood motor trip avthondi,Chemical solvent vapors room lo vasthunnayi suction off undi.,Laboratory Equipment,HIGH,mixed,ind_59,c360-synth-2026.1_synthetic_independent_eval
+IND-00060,Fume hood motor trip avthondi,Chemical solvent vapors room lo vasthunnayi suction off undi.,Laboratory Equipment,HIGH,mixed,ind_60,c360-synth-2026.1_synthetic_independent_eval
+IND-00061,Overhead tank supply dry,No running water in west wing washrooms and drinking coolers all morning.,Water Supply,HIGH,en,ind_61,c360-synth-2026.1_synthetic_independent_eval
+IND-00062,Overhead tank supply dry,No running water in west wing washrooms and drinking coolers all morning. Kindly prioritize check.,Water Supply,HIGH,en,ind_62,c360-synth-2026.1_synthetic_independent_eval
+IND-00063,Overhead tank supply dry,No running water in west wing washrooms and drinking coolers all morning. Observed right now.,Water Supply,HIGH,en,ind_63,c360-synth-2026.1_synthetic_independent_eval
+IND-00064,Overhead tank supply dry,No running water in west wing washrooms and drinking coolers all morning. Reported for review.,Water Supply,HIGH,en,ind_64,c360-synth-2026.1_synthetic_independent_eval
+IND-00065,Corridor fountain hose burst,Flexible braided pipe under water chiller snapped flooding floor beside power plug.,Water Supply,CRITICAL,en,ind_65,c360-synth-2026.1_synthetic_independent_eval
+IND-00066,Corridor fountain hose burst,Flexible braided pipe under water chiller snapped flooding floor beside power plug. Kindly prioritize check.,Water Supply,CRITICAL,en,ind_66,c360-synth-2026.1_synthetic_independent_eval
+IND-00067,Corridor fountain hose burst,Flexible braided pipe under water chiller snapped flooding floor beside power plug. Observed right now.,Water Supply,CRITICAL,en,ind_67,c360-synth-2026.1_synthetic_independent_eval
+IND-00068,Corridor fountain hose burst,Flexible braided pipe under water chiller snapped flooding floor beside power plug. Reported for review.,Water Supply,CRITICAL,en,ind_68,c360-synth-2026.1_synthetic_independent_eval
+IND-00069,తాగునీటి కూలర్ కారుతోంది,కూలర్ వెనుక వాల్వ్ నుండి నీరు నిరంతరం బయటకు కారుతోంది.,Water Supply,MEDIUM,te,ind_69,c360-synth-2026.1_synthetic_independent_eval
+IND-00070,తాగునీటి కూలర్ కారుతోంది,కూలర్ వెనుక వాల్వ్ నుండి నీరు నిరంతరం బయటకు కారుతోంది.,Water Supply,MEDIUM,te,ind_70,c360-synth-2026.1_synthetic_independent_eval
+IND-00071,తాగునీటి కూలర్ కారుతోంది,కూలర్ వెనుక వాల్వ్ నుండి నీరు నిరంతరం బయటకు కారుతోంది.,Water Supply,MEDIUM,te,ind_71,c360-synth-2026.1_synthetic_independent_eval
+IND-00072,తాగునీటి కూలర్ కారుతోంది,కూలర్ వెనుక వాల్వ్ నుండి నీరు నిరంతరం బయటకు కారుతోంది.,Water Supply,MEDIUM,te,ind_72,c360-synth-2026.1_synthetic_independent_eval
+IND-00073,RO water salty metallic taste,Filtered drinking water tastes salty after today's maintenance flush.,Water Supply,MEDIUM,en,ind_73,c360-synth-2026.1_synthetic_independent_eval
+IND-00074,RO water salty metallic taste,Filtered drinking water tastes salty after today's maintenance flush. Kindly prioritize check.,Water Supply,MEDIUM,en,ind_74,c360-synth-2026.1_synthetic_independent_eval
+IND-00075,RO water salty metallic taste,Filtered drinking water tastes salty after today's maintenance flush. Observed right now.,Water Supply,MEDIUM,en,ind_75,c360-synth-2026.1_synthetic_independent_eval
+IND-00076,RO water salty metallic taste,Filtered drinking water tastes salty after today's maintenance flush. Reported for review.,Water Supply,MEDIUM,en,ind_76,c360-synth-2026.1_synthetic_independent_eval
+IND-00077,Garden tap konchem slow vasthondi,Outside wash tap low pressure valla bucket fill avvataniki time paduthondi.,Water Supply,LOW,te_rom,ind_77,c360-synth-2026.1_synthetic_independent_eval
+IND-00078,Garden tap konchem slow vasthondi,Outside wash tap low pressure valla bucket fill avvataniki time paduthondi.,Water Supply,LOW,te_rom,ind_78,c360-synth-2026.1_synthetic_independent_eval
+IND-00079,Garden tap konchem slow vasthondi,Outside wash tap low pressure valla bucket fill avvataniki time paduthondi.,Water Supply,LOW,te_rom,ind_79,c360-synth-2026.1_synthetic_independent_eval
+IND-00080,Garden tap konchem slow vasthondi,Outside wash tap low pressure valla bucket fill avvataniki time paduthondi.,Water Supply,LOW,te_rom,ind_80,c360-synth-2026.1_synthetic_independent_eval
+IND-00081,Overflowing restroom garbage,Sanitary bins and floor tissue waste uncollected causing strong stench.,Cleanliness and Sanitation,HIGH,en,ind_81,c360-synth-2026.1_synthetic_independent_eval
+IND-00082,Overflowing restroom garbage,Sanitary bins and floor tissue waste uncollected causing strong stench. Kindly prioritize check.,Cleanliness and Sanitation,HIGH,en,ind_82,c360-synth-2026.1_synthetic_independent_eval
+IND-00083,Overflowing restroom garbage,Sanitary bins and floor tissue waste uncollected causing strong stench. Observed right now.,Cleanliness and Sanitation,HIGH,en,ind_83,c360-synth-2026.1_synthetic_independent_eval
+IND-00084,Overflowing restroom garbage,Sanitary bins and floor tissue waste uncollected causing strong stench. Reported for review.,Cleanliness and Sanitation,HIGH,en,ind_84,c360-synth-2026.1_synthetic_independent_eval
+IND-00085,Shattered beaker glass on walkway,Sharp broken glass pieces scattered outside biochemistry storeroom door.,Cleanliness and Sanitation,CRITICAL,en,ind_85,c360-synth-2026.1_synthetic_independent_eval
+IND-00086,Shattered beaker glass on walkway,Sharp broken glass pieces scattered outside biochemistry storeroom door. Kindly prioritize check.,Cleanliness and Sanitation,CRITICAL,en,ind_86,c360-synth-2026.1_synthetic_independent_eval
+IND-00087,Shattered beaker glass on walkway,Sharp broken glass pieces scattered outside biochemistry storeroom door. Observed right now.,Cleanliness and Sanitation,CRITICAL,en,ind_87,c360-synth-2026.1_synthetic_independent_eval
+IND-00088,Shattered beaker glass on walkway,Sharp broken glass pieces scattered outside biochemistry storeroom door. Reported for review.,Cleanliness and Sanitation,CRITICAL,en,ind_88,c360-synth-2026.1_synthetic_independent_eval
+IND-00089,గదిలో చెత్త పేరుకుపోయింది,బెంచీల కింద ఆహార పొట్లాలు మరియు దుమ్ము శుభ్రం చేయలేదు.,Cleanliness and Sanitation,MEDIUM,te,ind_89,c360-synth-2026.1_synthetic_independent_eval
+IND-00090,గదిలో చెత్త పేరుకుపోయింది,బెంచీల కింద ఆహార పొట్లాలు మరియు దుమ్ము శుభ్రం చేయలేదు.,Cleanliness and Sanitation,MEDIUM,te,ind_90,c360-synth-2026.1_synthetic_independent_eval
+IND-00091,గదిలో చెత్త పేరుకుపోయింది,బెంచీల కింద ఆహార పొట్లాలు మరియు దుమ్ము శుభ్రం చేయలేదు.,Cleanliness and Sanitation,MEDIUM,te,ind_91,c360-synth-2026.1_synthetic_independent_eval
+IND-00092,గదిలో చెత్త పేరుకుపోయింది,బెంచీల కింద ఆహార పొట్లాలు మరియు దుమ్ము శుభ్రం చేయలేదు.,Cleanliness and Sanitation,MEDIUM,te,ind_92,c360-synth-2026.1_synthetic_independent_eval
+IND-00093,Lobby glass door dusty marks,Rain streaks on outer lobby door glass need wiping.,Cleanliness and Sanitation,LOW,en,ind_93,c360-synth-2026.1_synthetic_independent_eval
+IND-00094,Lobby glass door dusty marks,Rain streaks on outer lobby door glass need wiping. Kindly prioritize check.,Cleanliness and Sanitation,LOW,en,ind_94,c360-synth-2026.1_synthetic_independent_eval
+IND-00095,Lobby glass door dusty marks,Rain streaks on outer lobby door glass need wiping. Observed right now.,Cleanliness and Sanitation,LOW,en,ind_95,c360-synth-2026.1_synthetic_independent_eval
+IND-00096,Lobby glass door dusty marks,Rain streaks on outer lobby door glass need wiping. Reported for review.,Cleanliness and Sanitation,LOW,en,ind_96,c360-synth-2026.1_synthetic_independent_eval
+IND-00097,Washroom drain stink chala ekkuva,Floor drain block ayyi dirty water nilichi bad odor vastondi.,Cleanliness and Sanitation,HIGH,mixed,ind_97,c360-synth-2026.1_synthetic_independent_eval
+IND-00098,Washroom drain stink chala ekkuva,Floor drain block ayyi dirty water nilichi bad odor vastondi.,Cleanliness and Sanitation,HIGH,mixed,ind_98,c360-synth-2026.1_synthetic_independent_eval
+IND-00099,Washroom drain stink chala ekkuva,Floor drain block ayyi dirty water nilichi bad odor vastondi.,Cleanliness and Sanitation,HIGH,mixed,ind_99,c360-synth-2026.1_synthetic_independent_eval
+IND-00100,Washroom drain stink chala ekkuva,Floor drain block ayyi dirty water nilichi bad odor vastondi.,Cleanliness and Sanitation,HIGH,mixed,ind_100,c360-synth-2026.1_synthetic_independent_eval
+IND-00101,Desk arm-rest broken off,Writing tablet arm on lecture chair row 5 snapped off bolt.,Classroom Furniture,MEDIUM,en,ind_101,c360-synth-2026.1_synthetic_independent_eval
+IND-00102,Desk arm-rest broken off,Writing tablet arm on lecture chair row 5 snapped off bolt. Kindly prioritize check.,Classroom Furniture,MEDIUM,en,ind_102,c360-synth-2026.1_synthetic_independent_eval
+IND-00103,Desk arm-rest broken off,Writing tablet arm on lecture chair row 5 snapped off bolt. Observed right now.,Classroom Furniture,MEDIUM,en,ind_103,c360-synth-2026.1_synthetic_independent_eval
+IND-00104,Desk arm-rest broken off,Writing tablet arm on lecture chair row 5 snapped off bolt. Reported for review.,Classroom Furniture,MEDIUM,en,ind_104,c360-synth-2026.1_synthetic_independent_eval
+IND-00105,Chalkboard wooden mount cracking,Heavy blackboard wall support cracked on left corner risking drop.,Classroom Furniture,CRITICAL,en,ind_105,c360-synth-2026.1_synthetic_independent_eval
+IND-00106,Chalkboard wooden mount cracking,Heavy blackboard wall support cracked on left corner risking drop. Kindly prioritize check.,Classroom Furniture,CRITICAL,en,ind_106,c360-synth-2026.1_synthetic_independent_eval
+IND-00107,Chalkboard wooden mount cracking,Heavy blackboard wall support cracked on left corner risking drop. Observed right now.,Classroom Furniture,CRITICAL,en,ind_107,c360-synth-2026.1_synthetic_independent_eval
+IND-00108,Chalkboard wooden mount cracking,Heavy blackboard wall support cracked on left corner risking drop. Reported for review.,Classroom Furniture,CRITICAL,en,ind_108,c360-synth-2026.1_synthetic_independent_eval
+IND-00109,బెంచీ కాలు విరిగి పడిపోయింది,వెనుక వరుస విద్యార్థి డెస్క్ ఇనుప కాలు విరిగి కూర్చోవడానికి వీల్లేదు.,Classroom Furniture,HIGH,te,ind_109,c360-synth-2026.1_synthetic_independent_eval
+IND-00110,బెంచీ కాలు విరిగి పడిపోయింది,వెనుక వరుస విద్యార్థి డెస్క్ ఇనుప కాలు విరిగి కూర్చోవడానికి వీల్లేదు.,Classroom Furniture,HIGH,te,ind_110,c360-synth-2026.1_synthetic_independent_eval
+IND-00111,బెంచీ కాలు విరిగి పడిపోయింది,వెనుక వరుస విద్యార్థి డెస్క్ ఇనుప కాలు విరిగి కూర్చోవడానికి వీల్లేదు.,Classroom Furniture,HIGH,te,ind_111,c360-synth-2026.1_synthetic_independent_eval
+IND-00112,బెంచీ కాలు విరిగి పడిపోయింది,వెనుక వరుస విద్యార్థి డెస్క్ ఇనుప కాలు విరిగి కూర్చోవడానికి వీల్లేదు.,Classroom Furniture,HIGH,te,ind_112,c360-synth-2026.1_synthetic_independent_eval
+IND-00113,Seat cushion fabric frayed,Front seminar chair edge fabric torn slightly on seam.,Classroom Furniture,LOW,en,ind_113,c360-synth-2026.1_synthetic_independent_eval
+IND-00114,Seat cushion fabric frayed,Front seminar chair edge fabric torn slightly on seam. Kindly prioritize check.,Classroom Furniture,LOW,en,ind_114,c360-synth-2026.1_synthetic_independent_eval
+IND-00115,Seat cushion fabric frayed,Front seminar chair edge fabric torn slightly on seam. Observed right now.,Classroom Furniture,LOW,en,ind_115,c360-synth-2026.1_synthetic_independent_eval
+IND-00116,Seat cushion fabric frayed,Front seminar chair edge fabric torn slightly on seam. Reported for review.,Classroom Furniture,LOW,en,ind_116,c360-synth-2026.1_synthetic_independent_eval
+IND-00117,Bench nuts loose wobble avthunnayi,Writing time lo desk shake avthondi welding check kavali.,Classroom Furniture,MEDIUM,te_rom,ind_117,c360-synth-2026.1_synthetic_independent_eval
+IND-00118,Bench nuts loose wobble avthunnayi,Writing time lo desk shake avthondi welding check kavali.,Classroom Furniture,MEDIUM,te_rom,ind_118,c360-synth-2026.1_synthetic_independent_eval
+IND-00119,Bench nuts loose wobble avthunnayi,Writing time lo desk shake avthondi welding check kavali.,Classroom Furniture,MEDIUM,te_rom,ind_119,c360-synth-2026.1_synthetic_independent_eval
+IND-00120,Bench nuts loose wobble avthunnayi,Writing time lo desk shake avthondi welding check kavali.,Classroom Furniture,MEDIUM,te_rom,ind_120,c360-synth-2026.1_synthetic_independent_eval
+IND-00121,Plaster ceiling chunk fell on stairs,Concrete plaster piece detached from staircase soffit crashing onto landing.,Infrastructure,CRITICAL,en,ind_121,c360-synth-2026.1_synthetic_independent_eval
+IND-00122,Plaster ceiling chunk fell on stairs,Concrete plaster piece detached from staircase soffit crashing onto landing. Kindly prioritize check.,Infrastructure,CRITICAL,en,ind_122,c360-synth-2026.1_synthetic_independent_eval
+IND-00123,Plaster ceiling chunk fell on stairs,Concrete plaster piece detached from staircase soffit crashing onto landing. Observed right now.,Infrastructure,CRITICAL,en,ind_123,c360-synth-2026.1_synthetic_independent_eval
+IND-00124,Plaster ceiling chunk fell on stairs,Concrete plaster piece detached from staircase soffit crashing onto landing. Reported for review.,Infrastructure,CRITICAL,en,ind_124,c360-synth-2026.1_synthetic_independent_eval
+IND-00125,Monsoon dampness bubbling corridor wall,Water stains spreading down eastern corridor plaster after yesterday rain.,Infrastructure,HIGH,en,ind_125,c360-synth-2026.1_synthetic_independent_eval
+IND-00126,Monsoon dampness bubbling corridor wall,Water stains spreading down eastern corridor plaster after yesterday rain. Kindly prioritize check.,Infrastructure,HIGH,en,ind_126,c360-synth-2026.1_synthetic_independent_eval
+IND-00127,Monsoon dampness bubbling corridor wall,Water stains spreading down eastern corridor plaster after yesterday rain. Observed right now.,Infrastructure,HIGH,en,ind_127,c360-synth-2026.1_synthetic_independent_eval
+IND-00128,Monsoon dampness bubbling corridor wall,Water stains spreading down eastern corridor plaster after yesterday rain. Reported for review.,Infrastructure,HIGH,en,ind_128,c360-synth-2026.1_synthetic_independent_eval
+IND-00129,కిటికీ గ్లాస్ పగిలింది,తరగతి వెనుక కిటికీ అద్దం పగిలి గాలి మరియు వర్షం లోపలికి వస్తున్నాయి.,Infrastructure,MEDIUM,te,ind_129,c360-synth-2026.1_synthetic_independent_eval
+IND-00130,కిటికీ గ్లాస్ పగిలింది,తరగతి వెనుక కిటికీ అద్దం పగిలి గాలి మరియు వర్షం లోపలికి వస్తున్నాయి.,Infrastructure,MEDIUM,te,ind_130,c360-synth-2026.1_synthetic_independent_eval
+IND-00131,కిటికీ గ్లాస్ పగిలింది,తరగతి వెనుక కిటికీ అద్దం పగిలి గాలి మరియు వర్షం లోపలికి వస్తున్నాయి.,Infrastructure,MEDIUM,te,ind_131,c360-synth-2026.1_synthetic_independent_eval
+IND-00132,కిటికీ గ్లాస్ పగిలింది,తరగతి వెనుక కిటికీ అద్దం పగిలి గాలి మరియు వర్షం లోపలికి వస్తున్నాయి.,Infrastructure,MEDIUM,te,ind_132,c360-synth-2026.1_synthetic_independent_eval
+IND-00133,Floor tile grouting worn,Shallow grout gap between hallway tiles in east foyer.,Infrastructure,LOW,en,ind_133,c360-synth-2026.1_synthetic_independent_eval
+IND-00134,Floor tile grouting worn,Shallow grout gap between hallway tiles in east foyer. Kindly prioritize check.,Infrastructure,LOW,en,ind_134,c360-synth-2026.1_synthetic_independent_eval
+IND-00135,Floor tile grouting worn,Shallow grout gap between hallway tiles in east foyer. Observed right now.,Infrastructure,LOW,en,ind_135,c360-synth-2026.1_synthetic_independent_eval
+IND-00136,Floor tile grouting worn,Shallow grout gap between hallway tiles in east foyer. Reported for review.,Infrastructure,LOW,en,ind_136,c360-synth-2026.1_synthetic_independent_eval
+IND-00137,Window hinge crack ayyi sound,Heavy wind time lo classroom window loose frame bang avthondi.,Infrastructure,MEDIUM,mixed,ind_137,c360-synth-2026.1_synthetic_independent_eval
+IND-00138,Window hinge crack ayyi sound,Heavy wind time lo classroom window loose frame bang avthondi.,Infrastructure,MEDIUM,mixed,ind_138,c360-synth-2026.1_synthetic_independent_eval
+IND-00139,Window hinge crack ayyi sound,Heavy wind time lo classroom window loose frame bang avthondi.,Infrastructure,MEDIUM,mixed,ind_139,c360-synth-2026.1_synthetic_independent_eval
+IND-00140,Window hinge crack ayyi sound,Heavy wind time lo classroom window loose frame bang avthondi.,Infrastructure,MEDIUM,mixed,ind_140,c360-synth-2026.1_synthetic_independent_eval
+IND-00141,Kitchen gas cylinder regulator leaking,Pungent gas smell near stove hose inside canteen cooking line.,Canteen,CRITICAL,en,ind_141,c360-synth-2026.1_synthetic_independent_eval
+IND-00142,Kitchen gas cylinder regulator leaking,Pungent gas smell near stove hose inside canteen cooking line. Kindly prioritize check.,Canteen,CRITICAL,en,ind_142,c360-synth-2026.1_synthetic_independent_eval
+IND-00143,Kitchen gas cylinder regulator leaking,Pungent gas smell near stove hose inside canteen cooking line. Observed right now.,Canteen,CRITICAL,en,ind_143,c360-synth-2026.1_synthetic_independent_eval
+IND-00144,Kitchen gas cylinder regulator leaking,Pungent gas smell near stove hose inside canteen cooking line. Reported for review.,Canteen,CRITICAL,en,ind_144,c360-synth-2026.1_synthetic_independent_eval
+IND-00145,Curd and sambar spoiled sour,Today lunch batch smelled fermented causing nausea complaints.,Canteen,HIGH,en,ind_145,c360-synth-2026.1_synthetic_independent_eval
+IND-00146,Curd and sambar spoiled sour,Today lunch batch smelled fermented causing nausea complaints. Kindly prioritize check.,Canteen,HIGH,en,ind_146,c360-synth-2026.1_synthetic_independent_eval
+IND-00147,Curd and sambar spoiled sour,Today lunch batch smelled fermented causing nausea complaints. Observed right now.,Canteen,HIGH,en,ind_147,c360-synth-2026.1_synthetic_independent_eval
+IND-00148,Curd and sambar spoiled sour,Today lunch batch smelled fermented causing nausea complaints. Reported for review.,Canteen,HIGH,en,ind_148,c360-synth-2026.1_synthetic_independent_eval
+IND-00149,క్యాంటీన్ డైనింగ్ టేబుళ్లు మురికిగా ఉన్నాయి,లంచ్ తర్వాత టేబుళ్లపై మిగిలిన ఆహారం శుభ్రం చేయలేదు.,Canteen,MEDIUM,te,ind_149,c360-synth-2026.1_synthetic_independent_eval
+IND-00150,క్యాంటీన్ డైనింగ్ టేబుళ్లు మురికిగా ఉన్నాయి,లంచ్ తర్వాత టేబుళ్లపై మిగిలిన ఆహారం శుభ్రం చేయలేదు.,Canteen,MEDIUM,te,ind_150,c360-synth-2026.1_synthetic_independent_eval
+IND-00151,క్యాంటీన్ డైనింగ్ టేబుళ్లు మురికిగా ఉన్నాయి,లంచ్ తర్వాత టేబుళ్లపై మిగిలిన ఆహారం శుభ్రం చేయలేదు.,Canteen,MEDIUM,te,ind_151,c360-synth-2026.1_synthetic_independent_eval
+IND-00152,క్యాంటీన్ డైనింగ్ టేబుళ్లు మురికిగా ఉన్నాయి,లంచ్ తర్వాత టేబుళ్లపై మిగిలిన ఆహారం శుభ్రం చేయలేదు.,Canteen,MEDIUM,te,ind_152,c360-synth-2026.1_synthetic_independent_eval
+IND-00153,Napkin dispenser holder empty,Tissue box near handwash sink ran out of refills.,Canteen,LOW,en,ind_153,c360-synth-2026.1_synthetic_independent_eval
+IND-00154,Napkin dispenser holder empty,Tissue box near handwash sink ran out of refills. Kindly prioritize check.,Canteen,LOW,en,ind_154,c360-synth-2026.1_synthetic_independent_eval
+IND-00155,Napkin dispenser holder empty,Tissue box near handwash sink ran out of refills. Observed right now.,Canteen,LOW,en,ind_155,c360-synth-2026.1_synthetic_independent_eval
+IND-00156,Napkin dispenser holder empty,Tissue box near handwash sink ran out of refills. Reported for review.,Canteen,LOW,en,ind_156,c360-synth-2026.1_synthetic_independent_eval
+IND-00157,Canteen fridge cooling assalu ledu,Beverage cooler warm ga undi milk items kharab avthunnayi.,Canteen,HIGH,te_rom,ind_157,c360-synth-2026.1_synthetic_independent_eval
+IND-00158,Canteen fridge cooling assalu ledu,Beverage cooler warm ga undi milk items kharab avthunnayi.,Canteen,HIGH,te_rom,ind_158,c360-synth-2026.1_synthetic_independent_eval
+IND-00159,Canteen fridge cooling assalu ledu,Beverage cooler warm ga undi milk items kharab avthunnayi.,Canteen,HIGH,te_rom,ind_159,c360-synth-2026.1_synthetic_independent_eval
+IND-00160,Canteen fridge cooling assalu ledu,Beverage cooler warm ga undi milk items kharab avthunnayi.,Canteen,HIGH,te_rom,ind_160,c360-synth-2026.1_synthetic_independent_eval
+IND-00161,Bathroom geyser wire giving shock,Touching metal shower tap gives sharp electric shock inside dorm bathroom.,Hostel,CRITICAL,en,ind_161,c360-synth-2026.1_synthetic_independent_eval
+IND-00162,Bathroom geyser wire giving shock,Touching metal shower tap gives sharp electric shock inside dorm bathroom. Kindly prioritize check.,Hostel,CRITICAL,en,ind_162,c360-synth-2026.1_synthetic_independent_eval
+IND-00163,Bathroom geyser wire giving shock,Touching metal shower tap gives sharp electric shock inside dorm bathroom. Observed right now.,Hostel,CRITICAL,en,ind_163,c360-synth-2026.1_synthetic_independent_eval
+IND-00164,Bathroom geyser wire giving shock,Touching metal shower tap gives sharp electric shock inside dorm bathroom. Reported for review.,Hostel,CRITICAL,en,ind_164,c360-synth-2026.1_synthetic_independent_eval
+IND-00165,Hot water boiler heating coil failed,Cold showers across entire second hostel wing before morning classes.,Hostel,HIGH,en,ind_165,c360-synth-2026.1_synthetic_independent_eval
+IND-00166,Hot water boiler heating coil failed,Cold showers across entire second hostel wing before morning classes. Kindly prioritize check.,Hostel,HIGH,en,ind_166,c360-synth-2026.1_synthetic_independent_eval
+IND-00167,Hot water boiler heating coil failed,Cold showers across entire second hostel wing before morning classes. Observed right now.,Hostel,HIGH,en,ind_167,c360-synth-2026.1_synthetic_independent_eval
+IND-00168,Hot water boiler heating coil failed,Cold showers across entire second hostel wing before morning classes. Reported for review.,Hostel,HIGH,en,ind_168,c360-synth-2026.1_synthetic_independent_eval
+IND-00169,హాస్టల్ గది దోమల నెట్ చిరిగింది,కిటికీ జాలి చిరిగిపోయి రాత్రి దోమలు గదిలోకి వస్తున్నాయి.,Hostel,MEDIUM,te,ind_169,c360-synth-2026.1_synthetic_independent_eval
+IND-00170,హాస్టల్ గది దోమల నెట్ చిరిగింది,కిటికీ జాలి చిరిగిపోయి రాత్రి దోమలు గదిలోకి వస్తున్నాయి.,Hostel,MEDIUM,te,ind_170,c360-synth-2026.1_synthetic_independent_eval
+IND-00171,హాస్టల్ గది దోమల నెట్ చిరిగింది,కిటికీ జాలి చిరిగిపోయి రాత్రి దోమలు గదిలోకి వస్తున్నాయి.,Hostel,MEDIUM,te,ind_171,c360-synth-2026.1_synthetic_independent_eval
+IND-00172,హాస్టల్ గది దోమల నెట్ చిరిగింది,కిటికీ జాలి చిరిగిపోయి రాత్రి దోమలు గదిలోకి వస్తున్నాయి.,Hostel,MEDIUM,te,ind_172,c360-synth-2026.1_synthetic_independent_eval
+IND-00173,Dorm corridor bell chime soft,Warden desk buzzer rings faintly from ground stairwell.,Hostel,LOW,en,ind_173,c360-synth-2026.1_synthetic_independent_eval
+IND-00174,Dorm corridor bell chime soft,Warden desk buzzer rings faintly from ground stairwell. Kindly prioritize check.,Hostel,LOW,en,ind_174,c360-synth-2026.1_synthetic_independent_eval
+IND-00175,Dorm corridor bell chime soft,Warden desk buzzer rings faintly from ground stairwell. Observed right now.,Hostel,LOW,en,ind_175,c360-synth-2026.1_synthetic_independent_eval
+IND-00176,Dorm corridor bell chime soft,Warden desk buzzer rings faintly from ground stairwell. Reported for review.,Hostel,LOW,en,ind_176,c360-synth-2026.1_synthetic_independent_eval
+IND-00177,Hostel room cupboard bolt poyindi,Valuable laptops safe pettadaniki almirah latch virigipoyindi.,Hostel,HIGH,mixed,ind_177,c360-synth-2026.1_synthetic_independent_eval
+IND-00178,Hostel room cupboard bolt poyindi,Valuable laptops safe pettadaniki almirah latch virigipoyindi.,Hostel,HIGH,mixed,ind_178,c360-synth-2026.1_synthetic_independent_eval
+IND-00179,Hostel room cupboard bolt poyindi,Valuable laptops safe pettadaniki almirah latch virigipoyindi.,Hostel,HIGH,mixed,ind_179,c360-synth-2026.1_synthetic_independent_eval
+IND-00180,Hostel room cupboard bolt poyindi,Valuable laptops safe pettadaniki almirah latch virigipoyindi.,Hostel,HIGH,mixed,ind_180,c360-synth-2026.1_synthetic_independent_eval
+IND-00181,Archive aisle smoke odor,Electrical burning smell coming out of rare manuscripts stack lighting duct.,Library,CRITICAL,en,ind_181,c360-synth-2026.1_synthetic_independent_eval
+IND-00182,Archive aisle smoke odor,Electrical burning smell coming out of rare manuscripts stack lighting duct. Kindly prioritize check.,Library,CRITICAL,en,ind_182,c360-synth-2026.1_synthetic_independent_eval
+IND-00183,Archive aisle smoke odor,Electrical burning smell coming out of rare manuscripts stack lighting duct. Observed right now.,Library,CRITICAL,en,ind_183,c360-synth-2026.1_synthetic_independent_eval
+IND-00184,Archive aisle smoke odor,Electrical burning smell coming out of rare manuscripts stack lighting duct. Reported for review.,Library,CRITICAL,en,ind_184,c360-synth-2026.1_synthetic_independent_eval
+IND-00185,Quiet hall air conditioning stopped,Central reading hall temperature climbed sharply with zero fresh air.,Library,HIGH,en,ind_185,c360-synth-2026.1_synthetic_independent_eval
+IND-00186,Quiet hall air conditioning stopped,Central reading hall temperature climbed sharply with zero fresh air. Kindly prioritize check.,Library,HIGH,en,ind_186,c360-synth-2026.1_synthetic_independent_eval
+IND-00187,Quiet hall air conditioning stopped,Central reading hall temperature climbed sharply with zero fresh air. Observed right now.,Library,HIGH,en,ind_187,c360-synth-2026.1_synthetic_independent_eval
+IND-00188,Quiet hall air conditioning stopped,Central reading hall temperature climbed sharply with zero fresh air. Reported for review.,Library,HIGH,en,ind_188,c360-synth-2026.1_synthetic_independent_eval
+IND-00189,లైబ్రరీ కంప్యూటర్ ఆగిపోయింది,పుస్తకాల జాబితా వెతికే సిస్టమ్ స్క్రీన్ ఫ్రీజ్ అయింది.,Library,MEDIUM,te,ind_189,c360-synth-2026.1_synthetic_independent_eval
+IND-00190,లైబ్రరీ కంప్యూటర్ ఆగిపోయింది,పుస్తకాల జాబితా వెతికే సిస్టమ్ స్క్రీన్ ఫ్రీజ్ అయింది.,Library,MEDIUM,te,ind_190,c360-synth-2026.1_synthetic_independent_eval
+IND-00191,లైబ్రరీ కంప్యూటర్ ఆగిపోయింది,పుస్తకాల జాబితా వెతికే సిస్టమ్ స్క్రీన్ ఫ్రీజ్ అయింది.,Library,MEDIUM,te,ind_191,c360-synth-2026.1_synthetic_independent_eval
+IND-00192,లైబ్రరీ కంప్యూటర్ ఆగిపోయింది,పుస్తకాల జాబితా వెతికే సిస్టమ్ స్క్రీన్ ఫ్రీజ్ అయింది.,Library,MEDIUM,te,ind_192,c360-synth-2026.1_synthetic_independent_eval
+IND-00193,Magazine rack acrylic label cracked,Periodicals shelf front tag holder snapped corner.,Library,LOW,en,ind_193,c360-synth-2026.1_synthetic_independent_eval
+IND-00194,Magazine rack acrylic label cracked,Periodicals shelf front tag holder snapped corner. Kindly prioritize check.,Library,LOW,en,ind_194,c360-synth-2026.1_synthetic_independent_eval
+IND-00195,Magazine rack acrylic label cracked,Periodicals shelf front tag holder snapped corner. Observed right now.,Library,LOW,en,ind_195,c360-synth-2026.1_synthetic_independent_eval
+IND-00196,Magazine rack acrylic label cracked,Periodicals shelf front tag holder snapped corner. Reported for review.,Library,LOW,en,ind_196,c360-synth-2026.1_synthetic_independent_eval
+IND-00197,Library bay power plugs dead,Reading desk center laptop charging sockets lo power assalu ledu.,Library,MEDIUM,te_rom,ind_197,c360-synth-2026.1_synthetic_independent_eval
+IND-00198,Library bay power plugs dead,Reading desk center laptop charging sockets lo power assalu ledu.,Library,MEDIUM,te_rom,ind_198,c360-synth-2026.1_synthetic_independent_eval
+IND-00199,Library bay power plugs dead,Reading desk center laptop charging sockets lo power assalu ledu.,Library,MEDIUM,te_rom,ind_199,c360-synth-2026.1_synthetic_independent_eval
+IND-00200,Library bay power plugs dead,Reading desk center laptop charging sockets lo power assalu ledu.,Library,MEDIUM,te_rom,ind_200,c360-synth-2026.1_synthetic_independent_eval
+IND-00201,Campus lane harassment and threat,Unidentified persons verbally harassed and threatened students near dark rear lane.,Safety and Security,CRITICAL,en,ind_201,c360-synth-2026.1_synthetic_independent_eval
+IND-00202,Campus lane harassment and threat,Unidentified persons verbally harassed and threatened students near dark rear lane. Kindly prioritize check.,Safety and Security,CRITICAL,en,ind_202,c360-synth-2026.1_synthetic_independent_eval
+IND-00203,Campus lane harassment and threat,Unidentified persons verbally harassed and threatened students near dark rear lane. Observed right now.,Safety and Security,CRITICAL,en,ind_203,c360-synth-2026.1_synthetic_independent_eval
+IND-00204,Campus lane harassment and threat,Unidentified persons verbally harassed and threatened students near dark rear lane. Reported for review.,Safety and Security,CRITICAL,en,ind_204,c360-synth-2026.1_synthetic_independent_eval
+IND-00205,Emergency crash door lock broken,Ground wing fire escape door fails to latch at night leaving building open.,Safety and Security,HIGH,en,ind_205,c360-synth-2026.1_synthetic_independent_eval
+IND-00206,Emergency crash door lock broken,Ground wing fire escape door fails to latch at night leaving building open. Kindly prioritize check.,Safety and Security,HIGH,en,ind_206,c360-synth-2026.1_synthetic_independent_eval
+IND-00207,Emergency crash door lock broken,Ground wing fire escape door fails to latch at night leaving building open. Observed right now.,Safety and Security,HIGH,en,ind_207,c360-synth-2026.1_synthetic_independent_eval
+IND-00208,Emergency crash door lock broken,Ground wing fire escape door fails to latch at night leaving building open. Reported for review.,Safety and Security,HIGH,en,ind_208,c360-synth-2026.1_synthetic_independent_eval
+IND-00209,వెనుక గేటు దగ్గర చీకటిగా ఉంది,రాత్రిపూట లైట్లు లేకపోవడం వల్ల నడవడానికి సురక్షితంగా లేదు.,Safety and Security,HIGH,te,ind_209,c360-synth-2026.1_synthetic_independent_eval
+IND-00210,వెనుక గేటు దగ్గర చీకటిగా ఉంది,రాత్రిపూట లైట్లు లేకపోవడం వల్ల నడవడానికి సురక్షితంగా లేదు.,Safety and Security,HIGH,te,ind_210,c360-synth-2026.1_synthetic_independent_eval
+IND-00211,వెనుక గేటు దగ్గర చీకటిగా ఉంది,రాత్రిపూట లైట్లు లేకపోవడం వల్ల నడవడానికి సురక్షితంగా లేదు.,Safety and Security,HIGH,te,ind_211,c360-synth-2026.1_synthetic_independent_eval
+IND-00212,వెనుక గేటు దగ్గర చీకటిగా ఉంది,రాత్రిపూట లైట్లు లేకపోవడం వల్ల నడవడానికి సురక్షితంగా లేదు.,Safety and Security,HIGH,te,ind_212,c360-synth-2026.1_synthetic_independent_eval
+IND-00213,CCTV corridor dome misaligned,East floor camera turned sideways leaving lockers out of view.,Safety and Security,MEDIUM,en,ind_213,c360-synth-2026.1_synthetic_independent_eval
+IND-00214,CCTV corridor dome misaligned,East floor camera turned sideways leaving lockers out of view. Kindly prioritize check.,Safety and Security,MEDIUM,en,ind_214,c360-synth-2026.1_synthetic_independent_eval
+IND-00215,CCTV corridor dome misaligned,East floor camera turned sideways leaving lockers out of view. Observed right now.,Safety and Security,MEDIUM,en,ind_215,c360-synth-2026.1_synthetic_independent_eval
+IND-00216,CCTV corridor dome misaligned,East floor camera turned sideways leaving lockers out of view. Reported for review.,Safety and Security,MEDIUM,en,ind_216,c360-synth-2026.1_synthetic_independent_eval
+IND-00217,Fire exit door boxes tho block,Corridor cylinder gauge zero undi and escape gate jammed undi.,Safety and Security,CRITICAL,mixed,ind_217,c360-synth-2026.1_synthetic_independent_eval
+IND-00218,Fire exit door boxes tho block,Corridor cylinder gauge zero undi and escape gate jammed undi.,Safety and Security,CRITICAL,mixed,ind_218,c360-synth-2026.1_synthetic_independent_eval
+IND-00219,Fire exit door boxes tho block,Corridor cylinder gauge zero undi and escape gate jammed undi.,Safety and Security,CRITICAL,mixed,ind_219,c360-synth-2026.1_synthetic_independent_eval
+IND-00220,Fire exit door boxes tho block,Corridor cylinder gauge zero undi and escape gate jammed undi.,Safety and Security,CRITICAL,mixed,ind_220,c360-synth-2026.1_synthetic_independent_eval
+IND-00221,Storm fallen tree blocked emergency road,Large tree snapped onto main ambulance access road pulling down overhead cable.,Other,CRITICAL,en,ind_221,c360-synth-2026.1_synthetic_independent_eval
+IND-00222,Storm fallen tree blocked emergency road,Large tree snapped onto main ambulance access road pulling down overhead cable. Kindly prioritize check.,Other,CRITICAL,en,ind_222,c360-synth-2026.1_synthetic_independent_eval
+IND-00223,Storm fallen tree blocked emergency road,Large tree snapped onto main ambulance access road pulling down overhead cable. Observed right now.,Other,CRITICAL,en,ind_223,c360-synth-2026.1_synthetic_independent_eval
+IND-00224,Storm fallen tree blocked emergency road,Large tree snapped onto main ambulance access road pulling down overhead cable. Reported for review.,Other,CRITICAL,en,ind_224,c360-synth-2026.1_synthetic_independent_eval
+IND-00225,Hornet nest growing over archway,Stinging wasps building nest directly above auditorium entrance.,Other,HIGH,en,ind_225,c360-synth-2026.1_synthetic_independent_eval
+IND-00226,Hornet nest growing over archway,Stinging wasps building nest directly above auditorium entrance. Kindly prioritize check.,Other,HIGH,en,ind_226,c360-synth-2026.1_synthetic_independent_eval
+IND-00227,Hornet nest growing over archway,Stinging wasps building nest directly above auditorium entrance. Observed right now.,Other,HIGH,en,ind_227,c360-synth-2026.1_synthetic_independent_eval
+IND-00228,Hornet nest growing over archway,Stinging wasps building nest directly above auditorium entrance. Reported for review.,Other,HIGH,en,ind_228,c360-synth-2026.1_synthetic_independent_eval
+IND-00229,గోడ గడియారం ఆగిపోయింది,సెమినార్ హాల్ ముందు గోడ గడియారం మూడు రోజులుగా తిరగడం లేదు.,Other,LOW,te,ind_229,c360-synth-2026.1_synthetic_independent_eval
+IND-00230,గోడ గడియారం ఆగిపోయింది,సెమినార్ హాల్ ముందు గోడ గడియారం మూడు రోజులుగా తిరగడం లేదు.,Other,LOW,te,ind_230,c360-synth-2026.1_synthetic_independent_eval
+IND-00231,గోడ గడియారం ఆగిపోయింది,సెమినార్ హాల్ ముందు గోడ గడియారం మూడు రోజులుగా తిరగడం లేదు.,Other,LOW,te,ind_231,c360-synth-2026.1_synthetic_independent_eval
+IND-00232,గోడ గడియారం ఆగిపోయింది,సెమినార్ హాల్ ముందు గోడ గడియారం మూడు రోజులుగా తిరగడం లేదు.,Other,LOW,te,ind_232,c360-synth-2026.1_synthetic_independent_eval
+IND-00233,Shuttle bus departure chart wrong,Transport notice board shows old timetable missing evening route.,Other,HIGH,en,ind_233,c360-synth-2026.1_synthetic_independent_eval
+IND-00234,Shuttle bus departure chart wrong,Transport notice board shows old timetable missing evening route. Kindly prioritize check.,Other,HIGH,en,ind_234,c360-synth-2026.1_synthetic_independent_eval
+IND-00235,Shuttle bus departure chart wrong,Transport notice board shows old timetable missing evening route. Observed right now.,Other,HIGH,en,ind_235,c360-synth-2026.1_synthetic_independent_eval
+IND-00236,Shuttle bus departure chart wrong,Transport notice board shows old timetable missing evening route. Reported for review.,Other,HIGH,en,ind_236,c360-synth-2026.1_synthetic_independent_eval
+IND-00237,Parking bike lines fade ayyayi,Marking paint clean leka entrance lane block avthondi.,Other,MEDIUM,te_rom,ind_237,c360-synth-2026.1_synthetic_independent_eval
+IND-00238,Parking bike lines fade ayyayi,Marking paint clean leka entrance lane block avthondi.,Other,MEDIUM,te_rom,ind_238,c360-synth-2026.1_synthetic_independent_eval
+IND-00239,Parking bike lines fade ayyayi,Marking paint clean leka entrance lane block avthondi.,Other,MEDIUM,te_rom,ind_239,c360-synth-2026.1_synthetic_independent_eval
+IND-00240,Parking bike lines fade ayyayi,Marking paint clean leka entrance lane block avthondi.,Other,MEDIUM,te_rom,ind_240,c360-synth-2026.1_synthetic_independent_eval

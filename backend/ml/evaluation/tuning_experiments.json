@@ -1,0 +1,61 @@
+{
+  "evaluated_at_utc": "2026-12-17T13:02:10.550605+00:00",
+  "baseline_val": {
+    "category_acc": 0.6093,
+    "category_macro_f1": 0.5976,
+    "priority_acc": 0.7519,
+    "priority_macro_f1": 0.8034,
+    "priority_critical_recall": 1.0
+  },
+  "category_experiments": [
+    {
+      "name": "LR_C4_mindf1_char25",
+      "group_cv_macro_f1": 0.5321,
+      "val_accuracy": 0.6204,
+      "val_macro_f1": 0.6098
+    },
+    {
+      "name": "LR_C6_mindf1_char25_title2x",
+      "group_cv_macro_f1": 0.5451,
+      "val_accuracy": 0.6074,
+      "val_macro_f1": 0.5845
+    },
+    {
+      "name": "CalLinearSVC_C0.5_sigmoid_mindf1",
+      "group_cv_macro_f1": 0.5388,
+      "val_accuracy": 0.55,
+      "val_macro_f1": 0.5151
+    },
+    {
+      "name": "LR_unbalanced_C3_mindf1",
+      "group_cv_macro_f1": 0.525,
+      "val_accuracy": 0.6204,
+      "val_macro_f1": 0.6098
+    }
+  ],
+  "priority_experiments": [
+    {
+      "name": "Prio_CalSVC_isotonic_cv5",
+      "group_cv_macro_f1": 0.5936,
+      "val_accuracy": 0.7444,
+      "val_macro_f1": 0.7963,
+      "val_critical_recall": 1.0
+    },
+    {
+      "name": "Prio_LR_C3_balanced",
+      "group_cv_macro_f1": 0.5951,
+      "val_accuracy": 0.7389,
+      "val_macro_f1": 0.7892,
+      "val_critical_recall": 1.0
+    },
+    {
+      "name": "Prio_CalSVC_C0.5_sigmoid",
+      "group_cv_macro_f1": 0.5793,
+      "val_accuracy": 0.7315,
+      "val_macro_f1": 0.7825,
+      "val_critical_recall": 1.0
+    }
+  ],
+  "promoted_to_artifacts": false,
+  "active_model_version": "c360-sklearn-v1.0.0"
+}

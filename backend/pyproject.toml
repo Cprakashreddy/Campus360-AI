@@ -1,0 +1,10 @@
+[project]
+name = "campus360-backend"
+version = "0.1.0"
+description = "Campus360 AI - QR-Based Online Complaint System (FastAPI Backend)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"

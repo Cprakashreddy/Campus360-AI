@@ -1,0 +1,1352 @@
+{
+  "evaluated_at_utc": "2026-12-17T13:05:07.830384+00:00",
+  "evaluation_disclaimer": "All metrics below were measured on held-out synthetic scenario splits, independently authored synthetic scenarios, and the untouched locked evaluation set. Real-world college complaint accuracy must be validated on genuine campus tickets after deployment.",
+  "model_version": "c360-sklearn-v1.0.0",
+  "dataset_version": "c360-synth-2026.1",
+  "dataset_sizes": {
+    "train": 2752,
+    "validation": 540,
+    "held_out_test": 552,
+    "independent_eval": 240,
+    "locked_final_eval": 72,
+    "duplicate_pairs": 160
+  },
+  "model_comparison_validation": {
+    "category": [
+      {
+        "model_name": "LogisticRegression",
+        "val_accuracy": 0.6093,
+        "val_macro_f1": 0.5976
+      },
+      {
+        "model_name": "CalibratedLinearSVC",
+        "val_accuracy": 0.5944,
+        "val_macro_f1": 0.5702
+      },
+      {
+        "model_name": "MultinomialNB",
+        "val_accuracy": 0.5815,
+        "val_macro_f1": 0.5715
+      }
+    ],
+    "category_selected": "LogisticRegression",
+    "priority": [
+      {
+        "model_name": "LogisticRegression",
+        "val_accuracy": 0.7481,
+        "val_macro_f1": 0.7983
+      },
+      {
+        "model_name": "CalibratedLinearSVC",
+        "val_accuracy": 0.7519,
+        "val_macro_f1": 0.8034
+      },
+      {
+        "model_name": "MultinomialNB",
+        "val_accuracy": 0.7352,
+        "val_macro_f1": 0.7853
+      }
+    ],
+    "priority_selected": "CalibratedLinearSVC"
+  },
+  "category_held_out_test": {
+    "samples": 552,
+    "accuracy": 0.6196,
+    "macro_precision": 0.6692,
+    "macro_recall": 0.6196,
+    "macro_f1": 0.6158,
+    "mean_confidence": 0.3357,
+    "labels": [
+      "Canteen",
+      "Classroom Furniture",
+      "Cleanliness and Sanitation",
+      "Electrical",
+      "Hostel",
+      "IT and Internet",
+      "Infrastructure",
+      "Laboratory Equipment",
+      "Library",
+      "Other",
+      "Safety and Security",
+      "Water Supply"
+    ],
+    "per_class": {
+      "Canteen": {
+        "precision": 0.7234,
+        "recall": 0.7391,
+        "f1": 0.7312,
+        "support": 46
+      },
+      "Classroom Furniture": {
+        "precision": 0.5147,
+        "recall": 0.7609,
+        "f1": 0.614,
+        "support": 46
+      },
+      "Cleanliness and Sanitation": {
+        "precision": 0.8286,
+        "recall": 0.6304,
+        "f1": 0.716,
+        "support": 46
+      },
+      "Electrical": {
+        "precision": 0.3673,
+        "recall": 0.7826,
+        "f1": 0.5,
+        "support": 46
+      },
+      "Hostel": {
+        "precision": 0.8974,
+        "recall": 0.7609,
+        "f1": 0.8235,
+        "support": 46
+      },
+      "IT and Internet": {
+        "precision": 0.825,
+        "recall": 0.7174,
+        "f1": 0.7674,
+        "support": 46
+      },
+      "Infrastructure": {
+        "precision": 0.5,
+        "recall": 0.6087,
+        "f1": 0.549,
+        "support": 46
+      },
+      "Laboratory Equipment": {
+        "precision": 0.5814,
+        "recall": 0.5435,
+        "f1": 0.5618,
+        "support": 46
+      },
+      "Library": {
+        "precision": 0.6875,
+        "recall": 0.2391,
+        "f1": 0.3548,
+        "support": 46
+      },
+      "Other": {
+        "precision": 0.5938,
+        "recall": 0.413,
+        "f1": 0.4872,
+        "support": 46
+      },
+      "Safety and Security": {
+        "precision": 0.8095,
+        "recall": 0.3696,
+        "f1": 0.5075,
+        "support": 46
+      },
+      "Water Supply": {
+        "precision": 0.7018,
+        "recall": 0.8696,
+        "f1": 0.7767,
+        "support": 46
+      }
+    },
+    "confusion_matrix": [
+      [
+        34,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        35,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        29,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        17
+      ],
+      [
+        6,
+        0,
+        0,
+        36,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        35,
+        0,
+        3,
+        4,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        0,
+        33,
+        0,
+        7,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        0,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        13,
+        0,
+        1,
+        0,
+        25,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        29,
+        0,
+        6,
+        0,
+        0,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        6,
+        0,
+        2,
+        0,
+        0,
+        8,
+        1,
+        0,
+        19,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        12,
+        0,
+        0,
+        12,
+        0,
+        5,
+        0,
+        17,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        40
+      ]
+    ]
+  },
+  "category_independent_eval": {
+    "samples": 240,
+    "accuracy": 0.8083,
+    "macro_precision": 0.8421,
+    "macro_recall": 0.8083,
+    "macro_f1": 0.8073,
+    "mean_confidence": 0.4608,
+    "labels": [
+      "Canteen",
+      "Classroom Furniture",
+      "Cleanliness and Sanitation",
+      "Electrical",
+      "Hostel",
+      "IT and Internet",
+      "Infrastructure",
+      "Laboratory Equipment",
+      "Library",
+      "Other",
+      "Safety and Security",
+      "Water Supply"
+    ],
+    "per_class": {
+      "Canteen": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 20
+      },
+      "Classroom Furniture": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 20
+      },
+      "Cleanliness and Sanitation": {
+        "precision": 0.7143,
+        "recall": 1.0,
+        "f1": 0.8333,
+        "support": 20
+      },
+      "Electrical": {
+        "precision": 0.6061,
+        "recall": 1.0,
+        "f1": 0.7547,
+        "support": 20
+      },
+      "Hostel": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 20
+      },
+      "IT and Internet": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 20
+      },
+      "Infrastructure": {
+        "precision": 0.52,
+        "recall": 0.65,
+        "f1": 0.5778,
+        "support": 20
+      },
+      "Laboratory Equipment": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9744,
+        "support": 20
+      },
+      "Library": {
+        "precision": 0.6667,
+        "recall": 0.4,
+        "f1": 0.5,
+        "support": 20
+      },
+      "Other": {
+        "precision": 0.8571,
+        "recall": 0.6,
+        "f1": 0.7059,
+        "support": 20
+      },
+      "Safety and Security": {
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235,
+        "support": 20
+      },
+      "Water Supply": {
+        "precision": 0.7407,
+        "recall": 1.0,
+        "f1": 0.8511,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        16,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        20,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        13,
+        0,
+        0,
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        4,
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        4,
+        0,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        2,
+        14,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        20
+      ]
+    ]
+  },
+  "category_language_breakdown_test": {
+    "en": {
+      "samples": 144,
+      "accuracy": 0.6181,
+      "macro_f1": 0.5601
+    },
+    "mixed": {
+      "samples": 120,
+      "accuracy": 0.7,
+      "macro_f1": 0.685
+    },
+    "te": {
+      "samples": 144,
+      "accuracy": 0.5833,
+      "macro_f1": 0.5742
+    },
+    "te_rom": {
+      "samples": 144,
+      "accuracy": 0.5903,
+      "macro_f1": 0.5471
+    }
+  },
+  "category_language_breakdown_independent": {
+    "en": {
+      "samples": 144,
+      "accuracy": 0.8194,
+      "macro_f1": 0.814
+    },
+    "mixed": {
+      "samples": 24,
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "te": {
+      "samples": 48,
+      "accuracy": 0.75,
+      "macro_f1": 0.6667
+    },
+    "te_rom": {
+      "samples": 24,
+      "accuracy": 0.6667,
+      "macro_f1": 0.5
+    }
+  },
+  "priority_held_out_test": {
+    "samples": 552,
+    "accuracy": 0.625,
+    "macro_precision": 0.5835,
+    "macro_recall": 0.5496,
+    "macro_f1": 0.5626,
+    "mean_confidence": 0.778,
+    "labels": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ],
+    "per_class": {
+      "low": {
+        "precision": 0.1034,
+        "recall": 0.1304,
+        "f1": 0.1154,
+        "support": 46
+      },
+      "medium": {
+        "precision": 0.6404,
+        "recall": 0.7065,
+        "f1": 0.6718,
+        "support": 184
+      },
+      "high": {
+        "precision": 0.59,
+        "recall": 0.57,
+        "f1": 0.5799,
+        "support": 207
+      },
+      "critical": {
+        "precision": 1.0,
+        "recall": 0.7913,
+        "f1": 0.8835,
+        "support": 115
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        16,
+        24,
+        0
+      ],
+      [
+        14,
+        130,
+        40,
+        0
+      ],
+      [
+        32,
+        57,
+        118,
+        0
+      ],
+      [
+        6,
+        0,
+        18,
+        91
+      ]
+    ]
+  },
+  "priority_independent_eval": {
+    "samples": 240,
+    "accuracy": 0.6958,
+    "macro_precision": 0.701,
+    "macro_recall": 0.6671,
+    "macro_f1": 0.6756,
+    "mean_confidence": 0.8117,
+    "labels": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ],
+    "per_class": {
+      "low": {
+        "precision": 0.4848,
+        "recall": 0.3636,
+        "f1": 0.4156,
+        "support": 44
+      },
+      "medium": {
+        "precision": 0.4881,
+        "recall": 0.6833,
+        "f1": 0.5694,
+        "support": 60
+      },
+      "high": {
+        "precision": 0.8312,
+        "recall": 0.8,
+        "f1": 0.8153,
+        "support": 80
+      },
+      "critical": {
+        "precision": 1.0,
+        "recall": 0.8214,
+        "f1": 0.902,
+        "support": 56
+      }
+    },
+    "confusion_matrix": [
+      [
+        16,
+        27,
+        1,
+        0
+      ],
+      [
+        15,
+        41,
+        4,
+        0
+      ],
+      [
+        0,
+        16,
+        64,
+        0
+      ],
+      [
+        2,
+        0,
+        8,
+        46
+      ]
+    ]
+  },
+  "confidence_threshold_analysis_independent": [
+    {
+      "threshold": 0.45,
+      "coverage": 0.4625,
+      "selective_accuracy": 1.0,
+      "flagged_for_manual_review": 129
+    },
+    {
+      "threshold": 0.55,
+      "coverage": 0.3542,
+      "selective_accuracy": 1.0,
+      "flagged_for_manual_review": 155
+    },
+    {
+      "threshold": 0.65,
+      "coverage": 0.2667,
+      "selective_accuracy": 1.0,
+      "flagged_for_manual_review": 176
+    },
+    {
+      "threshold": 0.75,
+      "coverage": 0.1042,
+      "selective_accuracy": 1.0,
+      "flagged_for_manual_review": 215
+    }
+  ],
+  "duplicate_detection_eval": {
+    "engine_evaluated": "sentence_transformers (with tfidf_fallback benchmark)",
+    "total_pairs": 160,
+    "positive_pairs": 80,
+    "negative_pairs": 80,
+    "initial_experimental_threshold": 0.8,
+    "recommended_fallback_threshold": 0.2,
+    "tfidf_batch_160_pairs_ms": 162.58,
+    "threshold_sweep": [
+      {
+        "threshold": 0.5,
+        "precision": 0.8571,
+        "recall": 0.975,
+        "f1": 0.9123,
+        "accuracy": 0.9062
+      },
+      {
+        "threshold": 0.55,
+        "precision": 0.8966,
+        "recall": 0.975,
+        "f1": 0.9341,
+        "accuracy": 0.9313
+      },
+      {
+        "threshold": 0.6,
+        "precision": 0.9375,
+        "recall": 0.9375,
+        "f1": 0.9375,
+        "accuracy": 0.9375
+      },
+      {
+        "threshold": 0.65,
+        "precision": 0.9859,
+        "recall": 0.875,
+        "f1": 0.9272,
+        "accuracy": 0.9313
+      },
+      {
+        "threshold": 0.7,
+        "precision": 1.0,
+        "recall": 0.7625,
+        "f1": 0.8652,
+        "accuracy": 0.8812
+      },
+      {
+        "threshold": 0.75,
+        "precision": 1.0,
+        "recall": 0.525,
+        "f1": 0.6885,
+        "accuracy": 0.7625
+      },
+      {
+        "threshold": 0.8,
+        "precision": 1.0,
+        "recall": 0.25,
+        "f1": 0.4,
+        "accuracy": 0.625
+      },
+      {
+        "threshold": 0.85,
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "accuracy": 0.55
+      }
+    ],
+    "tfidf_fallback_sweep": [
+      {
+        "threshold": 0.2,
+        "precision": 0.942,
+        "recall": 0.8125,
+        "f1": 0.8725,
+        "accuracy": 0.8812
+      },
+      {
+        "threshold": 0.25,
+        "precision": 0.9492,
+        "recall": 0.7,
+        "f1": 0.8058,
+        "accuracy": 0.8313
+      },
+      {
+        "threshold": 0.28,
+        "precision": 0.9636,
+        "recall": 0.6625,
+        "f1": 0.7852,
+        "accuracy": 0.8187
+      },
+      {
+        "threshold": 0.32,
+        "precision": 0.9556,
+        "recall": 0.5375,
+        "f1": 0.688,
+        "accuracy": 0.7562
+      },
+      {
+        "threshold": 0.36,
+        "precision": 0.95,
+        "recall": 0.475,
+        "f1": 0.6333,
+        "accuracy": 0.725
+      },
+      {
+        "threshold": 0.4,
+        "precision": 0.9655,
+        "recall": 0.35,
+        "f1": 0.5138,
+        "accuracy": 0.6687
+      },
+      {
+        "threshold": 0.5,
+        "precision": 1.0,
+        "recall": 0.1125,
+        "f1": 0.2022,
+        "accuracy": 0.5563
+      },
+      {
+        "threshold": 0.65,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.5
+      },
+      {
+        "threshold": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "accuracy": 0.5
+      }
+    ],
+    "dense_sentence_transformer_eval": {
+      "available": true,
+      "model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "license": "Apache-2.0",
+      "model_load_ms": 1878.27,
+      "batch_160_pairs_ms": 1629.39,
+      "single_query_p50_ms": 25.8,
+      "single_query_p95_ms": 39.56,
+      "rss_before_mb": 163.86,
+      "rss_after_mb": 1149.25,
+      "rss_delta_mb": 985.39,
+      "recommended_dense_threshold": 0.6,
+      "threshold_sweep": [
+        {
+          "threshold": 0.5,
+          "precision": 0.8571,
+          "recall": 0.975,
+          "f1": 0.9123,
+          "accuracy": 0.9062
+        },
+        {
+          "threshold": 0.55,
+          "precision": 0.8966,
+          "recall": 0.975,
+          "f1": 0.9341,
+          "accuracy": 0.9313
+        },
+        {
+          "threshold": 0.6,
+          "precision": 0.9375,
+          "recall": 0.9375,
+          "f1": 0.9375,
+          "accuracy": 0.9375
+        },
+        {
+          "threshold": 0.65,
+          "precision": 0.9859,
+          "recall": 0.875,
+          "f1": 0.9272,
+          "accuracy": 0.9313
+        },
+        {
+          "threshold": 0.7,
+          "precision": 1.0,
+          "recall": 0.7625,
+          "f1": 0.8652,
+          "accuracy": 0.8812
+        },
+        {
+          "threshold": 0.75,
+          "precision": 1.0,
+          "recall": 0.525,
+          "f1": 0.6885,
+          "accuracy": 0.7625
+        },
+        {
+          "threshold": 0.8,
+          "precision": 1.0,
+          "recall": 0.25,
+          "f1": 0.4,
+          "accuracy": 0.625
+        },
+        {
+          "threshold": 0.85,
+          "precision": 1.0,
+          "recall": 0.1,
+          "f1": 0.1818,
+          "accuracy": 0.55
+        }
+      ]
+    }
+  },
+  "cpu_latency_benchmark": {
+    "samples_timed": 80,
+    "category_p50_ms": 3.903,
+    "category_p95_ms": 6.631,
+    "priority_p50_ms": 8.639,
+    "priority_p95_ms": 13.675,
+    "duplicate_tfidf_p50_ms": 4.732,
+    "duplicate_tfidf_p95_ms": 7.515
+  },
+  "category_locked_final_eval": {
+    "samples": 72,
+    "accuracy": 0.8611,
+    "macro_precision": 0.8712,
+    "macro_recall": 0.8611,
+    "macro_f1": 0.8567,
+    "mean_confidence": 0.498,
+    "labels": [
+      "Canteen",
+      "Classroom Furniture",
+      "Cleanliness and Sanitation",
+      "Electrical",
+      "Hostel",
+      "IT and Internet",
+      "Infrastructure",
+      "Laboratory Equipment",
+      "Library",
+      "Other",
+      "Safety and Security",
+      "Water Supply"
+    ],
+    "per_class": {
+      "Canteen": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "support": 6
+      },
+      "Classroom Furniture": {
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273,
+        "support": 6
+      },
+      "Cleanliness and Sanitation": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "Electrical": {
+        "precision": 0.8333,
+        "recall": 0.8333,
+        "f1": 0.8333,
+        "support": 6
+      },
+      "Hostel": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "IT and Internet": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      },
+      "Infrastructure": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "Laboratory Equipment": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571,
+        "support": 6
+      },
+      "Library": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      },
+      "Other": {
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6,
+        "support": 6
+      },
+      "Safety and Security": {
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091,
+        "support": 6
+      },
+      "Water Supply": {
+        "precision": 0.8571,
+        "recall": 1.0,
+        "f1": 0.9231,
+        "support": 6
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        5,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "priority_locked_final_eval": {
+    "samples": 72,
+    "accuracy": 0.6944,
+    "macro_precision": 0.722,
+    "macro_recall": 0.6902,
+    "macro_f1": 0.7024,
+    "mean_confidence": 0.8173,
+    "labels": [
+      "low",
+      "medium",
+      "high",
+      "critical"
+    ],
+    "per_class": {
+      "low": {
+        "precision": 0.75,
+        "recall": 0.6923,
+        "f1": 0.72,
+        "support": 13
+      },
+      "medium": {
+        "precision": 0.7826,
+        "recall": 0.72,
+        "f1": 0.75,
+        "support": 25
+      },
+      "high": {
+        "precision": 0.5556,
+        "recall": 0.6818,
+        "f1": 0.6122,
+        "support": 22
+      },
+      "critical": {
+        "precision": 0.8,
+        "recall": 0.6667,
+        "f1": 0.7273,
+        "support": 12
+      }
+    },
+    "confusion_matrix": [
+      [
+        9,
+        2,
+        2,
+        0
+      ],
+      [
+        1,
+        18,
+        6,
+        0
+      ],
+      [
+        2,
+        3,
+        15,
+        2
+      ],
+      [
+        0,
+        0,
+        4,
+        8
+      ]
+    ]
+  },
+  "category_language_breakdown_locked_final": {
+    "en": {
+      "samples": 36,
+      "accuracy": 0.8056,
+      "macro_f1": 0.8016
+    },
+    "mixed": {
+      "samples": 12,
+      "accuracy": 0.9167,
+      "macro_f1": 0.8889
+    },
+    "te": {
+      "samples": 12,
+      "accuracy": 0.9167,
+      "macro_f1": 0.8889
+    },
+    "te_rom": {
+      "samples": 12,
+      "accuracy": 0.9167,
+      "macro_f1": 0.8889
+    }
+  }
+}

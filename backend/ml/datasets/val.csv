@@ -1,0 +1,541 @@
+complaint_id,title,description,category,priority,language,scenario_group,data_source
+VAL-00419,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00292,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00153,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00115,Soldering station iron tip oxidized,Soldering station iron tip oxidized. Attention needed — electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00313,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00231,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00298,Door hydraulic closer oil leaking,Door handle fingers pinch ayye laaga fast ga close avthondi. Requesting inspection at earliest.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00105,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00358,Canteen spoons basket empty undi,Canteen spoons basket empty undi. Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00438,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00210,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00142,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi. Please look into this issue.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00367,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00132,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00160,Overhead tank dry zero drinking water,Drinking water coolers and washrom overhead supply completely empty since 9 AM. Students are facing difficulty here.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00138,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00197,No soap or sanitization since week,Washroom sinks unwashed with bad smell and missing liquid soap dispensers.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00414,OPAC search kiosk frozen,OPAC search kiosk frozen. Inside Block A library catalog terminal near reference rack froze on lookup screen.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00363,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali. Requesting inspection at earliest.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00381,Hostel corridor notice board glass dusty,Block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00186,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00306,Door hydraulic closer oil leaking,Attention needed — door handle fingers pinch ayye laaga fast ga close avthondi. Kindly send maintenance soon.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00042,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00392,Hostel notice board hinge squeak sound,Minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00129,Soldering iron heat avvatledu,Soldering iron heat avvatledu. PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00163,Campus water cooler & taps dry,No drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00281,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00315,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly. Kindly send maintenance soon.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00461,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00011,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00278,Door hydraulic closer oil leaking,Door hydraulic closer oil leaking. Attention needed — door handle fingers pinch ayye laaga fast ga close avthondi.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00474,Urgent harassment and threat report,Urgent harassment and threat report. Students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00176,Overhead tank dry zero drinking water,Drinking water coolers and washrom overhead supply completely empty since 9 AM. Requesting inspection at earliest.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00251,నోటీసు బోర్డు బ్రేస్ వంగింది,నోటీసు బోర్డు బ్రేస్ వంగింది. గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00483,Active ragging and physical threat,Senior group cornered first-year students issuing physical threats near hostel gate.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00022,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00302,Door hydraulic closer oil leaking,Attention needed — door handle fingers pinch ayye laaga fast ga close avthondi.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00003,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu. Please verify.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00053,Lecture hall smartboard touch calibrate avvaledu,Urgent check requested: interactive screen response slightly shifted ga undi. Please look into this issue.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00154,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00504,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00429,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00342,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00515,Corridor display glass cabinet small alignment,Routine admin facility upkeep item. Students are facing difficulty here.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00258,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00280,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00038,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు. కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00321,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00118,Electronics lab soldering iron tip cold undi,Electronics lab soldering iron tip cold undi. Power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00465,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali. Please look into this issue.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00452,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00494,Urgent harassment and threat report,Observed during afternoon lab: students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00028,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00072,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi. Please look into this issue.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00086,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip. Please look into this issue.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00518,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali. Requesting inspection at earliest.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00453,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00190,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన. మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00416,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Kindly send maintenance soon.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00307,Door hydraulic closer leaking oil,Door hydraulic closer leaking oil. Since yesterday morning: overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00165,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00529,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00077,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00462,Urgent harassment and threat report,Urgent harassment and threat report. In second floor students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00007,UPS backup power cut lo off aindi,UPS backup power cut lo off aindi. Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00506,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00400,Hostel notice board hinge squeak sound,Minor maintenance check lo fix chesthe baguntundi. Please look into this issue.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00157,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00139,Campus water cooler & taps dry,Campus water cooler & taps dry. No drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00037,UPS backup failed completely,In second floor room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00411,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00318,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00179,Campus water cooler & taps dry,Campus water cooler & taps dry. Attention needed — no drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00265,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00383,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00149,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00486,Urgent harassment and threat report,Students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00362,హాస్టల్ బోర్డు తలుపు శబ్దం,హాస్టల్ బోర్డు తలుపు శబ్దం. బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00174,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi. Please look into this issue.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00440,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Please look into this issue.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00006,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు. కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00239,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00455,Verbal harassment and threat incident,Experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed. Requesting inspection at earliest.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00272,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,డోర్ క్లోజర్ ఆయిల్ కారుతోంది. పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00336,Cutlery spoon basket missing,In second floor steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00214,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00353,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00290,Door hydraulic closer oil leaking,Urgent check requested: door handle fingers pinch ayye laaga fast ga close avthondi. Students are facing difficulty here.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00250,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets. Kindly send maintenance soon.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00371,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00500,Notice glass showcase key misplaced,Urgent check requested: department corridor display case sliding glass needs spare latch alignment. Requesting inspection at earliest.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00156,Overhead tank dry zero drinking water,Drinking water coolers and washroom overhead supply completely empty since 9 AM. Kindly send maintenance soon.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00101,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00136,Overhead tank dry zero drinking water,Drinking water coolers and washroom overhead supply completely empty since 9 AM. Please look into this issue.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00049,Lecture hall smartboard touch calibrate avvaledu,Lecture hall smartboard touch calibrate avvaledu. Interactive screen response slightly shifted ga undi.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00106,Electronics lab soldering iron tip cold undi,Power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00206,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన. మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00360,Cutlery spoon basket missing,Urgent check requested: steel spoon tray at handwash end needs refill during second break. Students are facing difficulty here.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00532,Notice glass showcase key misplaced,Notice glass showcase key misplaced. In second floor department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00385,Hostel corridor notice board glass dusty,Hostel corridor notice board glass dusty. Since yesterday morning: block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00040,Exam hall lo UPS battery backup dead aindi,Inside Block A main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00089,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi. Please verify.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00540,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment. Please look into this issue.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00436,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00480,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00476,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00397,Hostel corridor notice board glass dusty,Block B dorm bulletin cabinet hinges squeak when wardens open it. Please look into this issue.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00257,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00289,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00527,Corridor display glass cabinet small alignment,Since yesterday morning: routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00303,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly. Requesting inspection at earliest.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00054,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00184,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00373,Hostel corridor notice board glass dusty,Block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00491,Active ragging and physical threat,Senior group cornered first-year students issuing physical threats near hostel gate.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00351,Snack counter deggara spoons tray empty,Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00382,హాస్టల్ బోర్డు తలుపు శబ్దం,హాస్టల్ బోర్డు తలుపు శబ్దం. బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00291,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00301,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi. Students are facing difficulty here.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00524,Notice glass showcase key misplaced,In second floor department corridor display case sliding glass needs spare latch alignment. Students are facing difficulty here.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00162,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00263,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00471,Verbal harassment and threat incident,Attention needed — experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed. Please verify.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00354,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali. Please verify.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00361,Hostel corridor notice board glass dusty,Observed during afternoon lab: block B dorm bulletin cabinet hinges squeak when wardens open it. Requesting inspection at earliest.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00050,Smartboard touch calibration off,Since yesterday morning: interactive flat panel registers pen touches three inches away from the tip. Kindly send maintenance soon.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00485,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00113,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00422,OPAC search kiosk frozen,Library catalog terminal near reference rack froze on lookup screen. Please look into this issue.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00242,Missing acoustic pinboard frame screw,In second floor classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00021,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam. Please look into this issue.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00060,Smartboard touch alignment marindi,Smartboard touch alignment marindi. Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00521,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00327,Snack counter deggara spoons tray empty,Break time lo spoons stock add cheyandi. Kindly send maintenance soon.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00193,Washroom clogged and foul odor,Blocked floor drain in third-floor washrom leaves stagnant foul water everywhere. Please look into this issue.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00043,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu. Please verify.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00151,Campus water cooler & taps dry,No drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00056,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00297,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00134,Electronics lab soldering iron tip cold undi,Observed during afternoon lab: power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00010,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు. కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00299,Door hydraulic closer leaking oil,Urgent check requested: overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00341,స్పూన్ల బుట్ట ఖాళీగా ఉంది,స్పూన్ల బుట్ట ఖాళీగా ఉంది. కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00510,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali. Requesting inspection at earliest.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00119,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00104,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00516,Notice glass showcase key misplaced,In second floor department coridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00393,Hostel corridor notice board glass dusty,Block B dorm bulletin cabinet hinges squeak when wardens open it. Students are facing difficulty here.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00339,Snack counter deggara spoons tray empty,Snack counter deggara spoons tray empty. In second floor break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00412,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00158,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00346,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali. Students are facing difficulty here.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00466,Urgent harassment and threat report,Since yesterday morning: students ni corner chesi threaten chesaru immediate security action kavali. Please look into this issue.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00195,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00472,వేధింపు మరియు బెదిరింపు ఘటన,"వేధింపు మరియు బెదిరింపు ఘటన. పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00490,Urgent harassment and threat report,In second floor students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00171,Campus water cooler & taps dry,No drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00267,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00329,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00041,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00404,Hostel notice board hinge squeak sound,Hostel notice board hinge squeak sound. Minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00044,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00273,Door hydraulic closer oil leak,Door hydraulic closer oil leak. Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00444,Library OPAC kiosk freeze aindi,"Library OPAC kiosk freeze aindi. Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00036,Exam hall lo UPS battery backup dead aindi,Observed during afternoon lab: main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00495,Verbal harassment and threat incident,Observed during afternoon lab: experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed. Students are facing difficulty here.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00123,Soldering station iron tip oxidized,Urgent check requested: electronics soldering iron fails to reach 350C melt temperature for PCB labs. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00016,Exam hall lo UPS battery backup dead aindi,Observed during afternoon lab: main power cut ayinappudu UPS switchover avvatledu. Kindly send maintenance soon.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00048,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00439,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00128,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00141,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00343,Snack counter deggara spoons tray empty,Attention needed — break time lo spoons stock add cheyandi. Requesting inspection at earliest.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00443,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00376,Hostel notice board hinge squeak sound,Urgent check requested: minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00282,Door hydraulic closer oil leaking,Door handle fingers pinch ayye laaga fast ga close avthondi. Please verify.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00152,Overhead tank dry zero drinking water,Drinking water coolers and washroom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00457,Harassment mariyu physical threat incident,Harassment mariyu physical threat incident. Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00492,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00445,Reading hall OPAC terminal and study lamp issue,Inside Block A catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00473,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali. Students are facing difficulty here.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00202,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00005,UPS backup failed completely,UPS backup failed completely. Room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00070,Smartboard touch calibration off,Since yesterday morning: interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00401,Hostel corridor notice board glass dusty,Block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00396,Hostel notice board hinge squeak sound,Minor maintenance check lo fix chesthe baguntundi. Please look into this issue.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00088,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00269,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00145,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00537,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00224,Washroom lo sanitation zero and drain blocked,Washroom lo sanitation zero and drain blocked. Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00069,Lecture hall smartboard touch calibrate avvaledu,Attention needed — interactive screen response slightly shifted ga undi. Please look into this issue.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00441,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi. Students are facing difficulty here.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00387,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00023,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00276,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,డోర్ క్లోజర్ ఆయిల్ కారుతోంది. పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00335,Snack counter deggara spoons tray empty,Snack counter deggara spoons tray empty. Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00513,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00514,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00229,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali. Please verify.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00233,Notice pinboard frame screw loose undi,Urgent check requested: wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00522,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00065,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00320,Cutlery spoon basket missing,Cutlery spoon basket missing. Steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00093,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00012,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu. Requesting inspection at earliest.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00216,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam. Requesting inspection at earliest.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00375,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00484,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00188,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam. Students are facing difficulty here.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00427,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది. పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00017,UPS backup failed completely,In second floor room inverter UPS failed during power cut leaving teaching podium dark mid-exam. Please verify.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00230,Missing acoustic pinboard frame screw,Inside Block A classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00270,Missing acoustic pinboard frame screw,Missing acoustic pinboard frame screw. Observed during afternoon lab: classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00234,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets. Kindly send maintenance soon.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00122,Electronics lab soldering iron tip cold undi,Observed during afternoon lab: power light on undi kani tip heat ravatledu. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00185,No soap or sanitization since week,No soap or sanitization since week. Attention needed — washroom sinks unwashed with bad smell and missing liquid soap dispensers.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00213,Washroom clogged and foul odor,Blocked floor drain in third-floor washroom leaves stagnant foul water everywhere. Students are facing difficulty here.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00147,Campus water cooler & taps dry,Urgent check requested: no drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00247,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00235,నోటీసు బోర్డు బ్రేస్ వంగింది,నోటీసు బోర్డు బ్రేస్ వంగింది. గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00293,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00074,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00384,Hostel notice board hinge squeak sound,Minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00131,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00015,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00170,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi. Students are facing difficulty here.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00377,Hostel corridor notice board glass dusty,Hostel corridor notice board glass dusty. Block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00366,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00099,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00199,Washroom drain block ayyi bad smell,Washroom drain block ayyi bad smell. 3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00057,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00430,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on. Students are facing difficulty here.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00169,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00467,Verbal harassment and threat incident,Experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00004,Exam hall lo UPS battery backup dead aindi,Observed during afternoon lab: main power cut ayinappudu UPS switchover avvatledu. Please verify.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00039,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00285,Door hydraulic closer oil leak,Door hydraulic closer oil leak. Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00463,Verbal harassment and threat incident,Experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00168,Overhead tank dry zero drinking water,In second floor drinking water coolers and washroom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00451,Verbal harassment and threat incident,Since yesterday morning: experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00198,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00277,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi. Students are facing difficulty here.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00244,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00525,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు. కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00220,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00509,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00081,Lecture hall smartboard touch calibrate avvaledu,Lecture hall smartboard touch calibrate avvaledu. Interactive screen response slightly shifted ga undi.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00523,Corridor display glass cabinet small alignment,Routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00264,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Requesting inspection at earliest.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00454,Urgent harassment and threat report,Urgent harassment and threat report. Students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00061,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi. Please verify.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00212,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00027,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00071,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00314,Door hydraulic closer oil leaking,Door handle fingers pinch ayye laaga fast ga close avthondi. Kindly send maintenance soon.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00434,OPAC search kiosk frozen,Library catalog terminal near reference rack froze on lookup screen.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00140,Overhead tank dry zero drinking water,Since yesterday morning: drinking water coolers and washroom overhead supply completely empty since 9 AM. Please verify.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00029,UPS backup failed completely,In second floor room inverter UPS failed during power cut leaving teaching podium dark mid-exam. Students are facing difficulty here.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00059,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00035,UPS backup power cut lo off aindi,UPS backup power cut lo off aindi. Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00126,Electronics lab soldering iron tip cold undi,Electronics lab soldering iron tip cold undi. Power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00246,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets. Please verify.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00526,Notice showcase sliding glass loose,Notice showcase sliding glass loose. Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00538,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali. Please look into this issue.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00507,Corridor display glass cabinet small alignment,Routine admin facility upkeep item. Requesting inspection at earliest.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00191,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi. Please verify.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00109,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu. Please verify.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00173,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00304,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00403,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00030,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు. కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00208,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00352,Cutlery spoon basket missing,In second floor steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00425,Reading hall OPAC terminal and study lamp issue,Since yesterday morning: catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00517,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00279,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00389,Hostel corridor notice board glass dusty,In second floor block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00305,Door hydraulic closer oil leak,Door hydraulic closer oil leak. Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00130,Electronics lab soldering iron tip cold undi,Since yesterday morning: power light on undi kani tip heat ravatledu. Please look into this issue.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00150,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi. Requesting inspection at earliest.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00055,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు. ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00009,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00261,Notice pinboard frame screw loose undi,Inside Block A wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00083,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00073,Lecture hall smartboard touch calibrate avvaledu,Urgent check requested: interactive screen response slightly shifted ga undi. Requesting inspection at earliest.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00386,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00111,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00108,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00075,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00468,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00300,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00357,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00435,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00390,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00245,Notice pinboard frame screw loose undi,Notice pinboard frame screw loose undi. Wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00207,Washroom drain block ayyi bad smell,Washroom drain block ayyi bad smell. 3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00498,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali. Please verify.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00274,Door hydraulic closer oil leaking,Attention needed — door handle fingers pinch ayye laaga fast ga close avthondi.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00135,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs. Requesting inspection at earliest.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00223,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00253,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali. Please look into this issue.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00046,Smartboard touch calibration off,In second floor interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00094,Electronics lab soldering iron tip cold undi,Power light on undi kani tip heat ravatledu. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00287,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00286,Door hydraulic closer oil leaking,Since yesterday morning: door handle fingers pinch ayye laaga fast ga close avthondi.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00345,స్పూన్ల బుట్ట ఖాళీగా ఉంది,స్పూన్ల బుట్ట ఖాళీగా ఉంది. కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00284,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00344,Cutlery spoon basket missing,Cutlery spoon basket missing. Steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00052,Smartboard touch alignment marindi,Smartboard touch alignment marindi. Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00203,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi. Students are facing difficulty here.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00080,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi. Kindly send maintenance soon.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00407,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00252,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Kindly send maintenance soon.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00008,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00051,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00020,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00196,Washroom lo sanitation zero and drain blocked,Since yesterday morning: heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00103,Soldering station iron tip oxidized,Soldering station iron tip oxidized. Electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00520,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00501,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00415,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది. పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00488,వేధింపు మరియు బెదిరింపు ఘటన,"వేధింపు మరియు బెదిరింపు ఘటన. పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00311,Door hydraulic closer leaking oil,Overhead aluminum door closer leaks dark fluid and slams door abruptly. Students are facing difficulty here.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00200,Washroom lo sanitation zero and drain blocked,Attention needed — heavy foul smell valla floor corridor lo kuda kurcholekapothunnam. Please verify.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00519,Corridor display glass cabinet small alignment,Corridor display glass cabinet small alignment. Routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00262,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00431,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00499,Corridor display glass cabinet small alignment,Attention needed — routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00283,Door hydraulic closer leaking oil,Inside Block A overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00026,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00047,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00402,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00241,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali. Requesting inspection at earliest.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00395,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali. Please verify.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00388,Hostel notice board hinge squeak sound,Urgent check requested: minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00260,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Kindly send maintenance soon.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00398,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00536,Notice glass showcase key misplaced,Inside Block A department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00217,No soap or sanitization since week,Washroom sinks unwashed with bad smell and missing liquid soap dispensers. Please verify.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00399,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali. Requesting inspection at earliest.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00067,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00116,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00182,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00531,Corridor display glass cabinet small alignment,Routine admin facility upkeep item. Kindly send maintenance soon.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00243,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00187,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00148,Overhead tank dry zero drinking water,Since yesterday morning: drinking water coolers and washroom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00001,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam. Requesting inspection at earliest.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00090,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00312,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00539,Corridor display glass cabinet small alignment,Corridor display glass cabinet small alignment. Since yesterday morning: routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00268,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Requesting inspection at earliest.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00098,Electronics lab soldering iron tip cold undi,Power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00368,Hostel notice board hinge squeak sound,Hostel notice board hinge squeak sound. Minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00410,Reading carrel lamp switch dead,Observed during afternoon lab: individual study desk lamp on quiet zone seat 14 does not turn on. Requesting inspection at earliest.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00227,నోటీసు బోర్డు బ్రేస్ వంగింది,నోటీసు బోర్డు బ్రేస్ వంగింది. గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00475,Active ragging and physical threat,Senior group cornered first-year students issuing physical threats near hostel gate.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00328,Cutlery spoon basket missing,Steel spoon tray at handwash end needs refill during second break. Please look into this issue.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00428,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00087,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు. ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00470,Urgent harassment and threat report,Students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00121,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu. Kindly send maintenance soon.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00110,Electronics lab soldering iron tip cold undi,Power light on undi kani tip heat ravatledu. Students are facing difficulty here.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00426,Reading carrel lamp switch dead,Urgent check requested: individual study desk lamp on quiet zone seat 14 does not turn on.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00432,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Requesting inspection at earliest.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00181,Washroom clogged and foul odor,Blocked floor drain in third-floor washroom leaves stagnant foul water everywhere.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00316,Cutlery spoon basket missing,Steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00192,Washroom lo sanitation zero and drain blocked,Observed during afternoon lab: heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00369,Hostel corridor notice board glass dusty,Hostel corridor notice board glass dusty. Block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00533,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00177,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00127,Soldering station iron tip oxidized,Attention needed — electronics soldering iron fails to reach 350C melt temperature for PCB labs. Please verify.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00249,Notice pinboard frame screw loose undi,Wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00324,Cutlery spoon basket missing,In second floor steel spoon tray at handwash end needs refill during second break. Requesting inspection at earliest.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00512,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment. Please look into this issue.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00295,Door hydraulic closer leaking oil,Observed during afternoon lab: overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00420,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Please look into this issue.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00450,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on. Kindly send maintenance soon.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00308,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00413,Reading hall OPAC terminal and study lamp issue,Reading hall OPAC terminal and study lamp issue. Catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00370,హాస్టల్ బోర్డు తలుపు శబ్దం,హాస్టల్ బోర్డు తలుపు శబ్దం. బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00505,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు. కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00201,Washroom clogged and foul odor,Attention needed — blocked floor drain in third-floor washroom leaves stagnant foul water everywhere. Please verify.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00496,Notice glass showcase key misplaced,Notice glass showcase key misplaced. Inside Block A department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00442,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00364,Hostel notice board hinge squeak sound,Since yesterday morning: minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00180,Overhead tank dry zero drinking water,Overhead tank dry zero drinking water. Drinking water coolers and washrom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00178,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi. Please verify.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00319,Snack counter deggara spoons tray empty,Observed during afternoon lab: break time lo spoons stock add cheyandi. Students are facing difficulty here.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00194,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00405,Hostel corridor notice board glass dusty,Observed during afternoon lab: block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00063,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00102,Electronics lab soldering iron tip cold undi,Urgent check requested: power light on undi kani tip heat ravatledu. Please verify.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00018,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00085,Lecture hall smartboard touch calibrate avvaledu,Interactive screen response slightly shifted ga undi. Please verify.,IT and Internet,MEDIUM,mixed,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00254,Missing acoustic pinboard frame screw,Missing acoustic pinboard frame screw. Attention needed — classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00045,UPS backup failed completely,Since yesterday morning: room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00356,Cutlery spoon basket missing,Steel spoon tray at handwash end needs refill during second break. Requesting inspection at earliest.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00322,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00477,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00204,Washroom lo sanitation zero and drain blocked,Heavy foul smell valla floor corridor lo kuda kurcholekapothunnam.,Cleanliness and Sanitation,HIGH,mixed,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00447,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00112,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00394,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00064,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi. Requesting inspection at earliest.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00406,OPAC search kiosk frozen,OPAC search kiosk frozen. Library catalog terminal near reference rack froze on lookup screen.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00478,Urgent harassment and threat report,Urgent check requested: students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00294,Door hydraulic closer oil leaking,Door hydraulic closer oil leaking. Since yesterday morning: door handle fingers pinch ayye laaga fast ga close avthondi.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00117,Soldering iron heat avvatledu,Soldering iron heat avvatledu. PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00155,Campus water cooler & taps dry,Inside Block A no drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00310,Door hydraulic closer oil leaking,In second floor door handle fingers pinch ayye laaga fast ga close avthondi. Kindly send maintenance soon.,Infrastructure,MEDIUM,mixed,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00014,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00218,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00062,Smartboard touch calibration off,Attention needed — interactive flat panel registers pen touches three inches away from the tip. Requesting inspection at earliest.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00493,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00340,Cutlery spoon basket missing,Steel spoon tray at handwash end needs refill during second break. Kindly send maintenance soon.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00238,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00164,Overhead tank dry zero drinking water,Observed during afternoon lab: drinking water coolers and washrom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00096,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00159,Campus water cooler & taps dry,No drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00034,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00066,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip. Kindly send maintenance soon.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00374,హాస్టల్ బోర్డు తలుపు శబ్దం,బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00092,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00460,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00248,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00078,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00437,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi. Please verify.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00528,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment. Please verify.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00448,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Requesting inspection at earliest.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00338,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali. Please look into this issue.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00266,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets. Please look into this issue.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00333,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00167,Campus water cooler & taps dry,In second floor no drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00189,Washroom clogged and foul odor,Blocked floor drain in third-floor washroom leaves stagnant foul water everywhere.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00482,Urgent harassment and threat report,Students ni corner chesi threaten chesaru immediate security action kavali. Please verify.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00033,UPS backup failed completely,UPS backup failed completely. Room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00275,Door hydraulic closer leaking oil,Door hydraulic closer leaking oil. Overhead aluminum door closer leaks dark fluid and slams door abruptly.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00225,No soap or sanitization since week,Inside Block A washroom sinks unwashed with bad smell and missing liquid soap dispensers.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00417,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00079,స్మార్ట్‌బోర్డ్ టచ్ సరిగ్గా లేదు,ఇంటరాక్టివ్ బోర్డుపై పెన్ను పెట్టిన చోట కాకుండా పక్కన గీత పడుతోంది.,IT and Internet,MEDIUM,te,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00481,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00183,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00359,Snack counter deggara spoons tray empty,Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00323,Snack counter deggara spoons tray empty,Snack counter deggara spoons tray empty. Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00391,Hostel block notice board squeak,Hostel block notice board squeak. Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00024,Exam hall lo UPS battery backup dead aindi,Inside Block A main power cut ayinappudu UPS switchover avvatledu. Requesting inspection at earliest.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00424,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00331,Snack counter deggara spoons tray empty,Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00032,Exam hall lo UPS battery backup dead aindi,Main power cut ayinappudu UPS switchover avvatledu.,Electrical,HIGH,mixed,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00143,Campus water cooler & taps dry,No drinking water available on entire wing immediate supply kavali. Students are facing difficulty here.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00489,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali. Students are facing difficulty here.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00002,యూపీఎస్ బ్యాకప్ పనిచేయట్లేదు,కరెంట్ పోయినప్పుడు యూపీఎస్ బ్యాకప్ ఆన్ అవ్వక పోడియం చీకటి అయింది.,Electrical,HIGH,te,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00240,Notice board side bracket bend aindi,Notice board side bracket bend aindi. Pinboard wall nundi konchem bayataki vachindi.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00487,Active ragging and physical threat,Senior group cornered first-year students issuing physical threats near hostel gate.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00097,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00209,Washroom clogged and foul odor,Blocked floor drain in third-floor washroom leaves stagnant foul water everywhere.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00166,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00350,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali. Please look into this issue.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00205,No soap or sanitization since week,Washroom sinks unwashed with bad smell and missing liquid soap dispensers.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00221,Washroom clogged and foul odor,Attention needed — blocked floor drain in third-floor washroom leaves stagnant foul water everywhere.,Cleanliness and Sanitation,HIGH,en,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00296,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00068,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00530,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali. Please look into this issue.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00237,Notice pinboard frame screw loose undi,Observed during afternoon lab: wall nundi bend ayyi tilt avthondi tightening kavali.,Classroom Furniture,MEDIUM,mixed,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00228,Notice board side bracket bend aindi,Notice board side bracket bend aindi. Pinboard wall nundi konchem bayataki vachindi.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00502,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00114,Electronics lab soldering iron tip cold undi,Electronics lab soldering iron tip cold undi. Power light on undi kani tip heat ravatledu.,Laboratory Equipment,MEDIUM,mixed,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00076,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00421,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00380,Hostel notice board hinge squeak sound,Urgent check requested: minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00449,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi. Please look into this issue.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00175,Campus water cooler & taps dry,Attention needed — no drinking water available on entire wing immediate supply kavali.,Water Supply,HIGH,mixed,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00408,Library OPAC kiosk freeze aindi,"Book catalog search PC hang aindi, seat 14 desk lamp kuda off undi. Kindly send maintenance soon.",Library,MEDIUM,te_rom,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00211,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00271,Door hydraulic closer leaking oil,Since yesterday morning: overhead aluminum door closer leaks dark fluid and slams door abruptly. Requesting inspection at earliest.,Infrastructure,MEDIUM,en,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00355,Snack counter deggara spoons tray empty,Attention needed — break time lo spoons stock add cheyandi. Requesting inspection at earliest.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00013,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam. Please look into this issue.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00347,Snack counter deggara spoons tray empty,Break time lo spoons stock add cheyandi.,Canteen,LOW,mixed,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00511,Corridor display glass cabinet small alignment,Routine admin facility upkeep item. Kindly send maintenance soon.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00479,Active ragging and physical threat,Senior group cornered first-year students issuing physical threats near hostel gate.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00332,Cutlery spoon basket missing,Cutlery spoon basket missing. Observed during afternoon lab: steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00446,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00084,Smartboard touch alignment marindi,Digital board meda pen okachota pedithe inko chota select avthondi.,IT and Internet,MEDIUM,te_rom,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00330,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00100,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00255,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00535,Corridor display glass cabinet small alignment,Routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00025,UPS backup failed completely,Room inverter UPS failed during power cut leaving teaching podium dark mid-exam.,Electrical,HIGH,en,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00256,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00348,Cutlery spoon basket missing,Steel spoon tray at handwash end needs refill during second break.,Canteen,LOW,en,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00503,Corridor display glass cabinet small alignment,Corridor display glass cabinet small alignment. Routine admin facility upkeep item.,Other,LOW,mixed,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00334,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00349,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00433,Reading hall OPAC terminal and study lamp issue,Reading hall OPAC terminal and study lamp issue. Inside Block A catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00137,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు. ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00133,Soldering iron heat avvatledu,PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00236,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Please look into this issue.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00409,Reading hall OPAC terminal and study lamp issue,Catalog lookup PC restart chesina screen freeze avthondi.,Library,MEDIUM,mixed,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00259,నోటీసు బోర్డు బ్రేస్ వంగింది,గోడ నోటీసు బోర్డు పక్క క్లాంప్ వంగి వాలింది.,Classroom Furniture,MEDIUM,te,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00534,Notice showcase sliding glass loose,Corridor display cabinet latch konchem adjust cheyali.,Other,LOW,te_rom,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00456,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00222,వాష్‌రూమ్ డ్రైన్ బ్లాక్ అయి దుర్వాసన,మూడవ అంతస్తు వాష్‌రూమ్ డ్రైన్ మూసుకుపోయి తీవ్రమైన దుర్వాసన వస్తోంది.,Cleanliness and Sanitation,HIGH,te,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00091,Soldering station iron tip oxidized,Electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00459,Verbal harassment and threat incident,Experienced intimidating harassment and threatening pursuit near parking lane; urgent security intervention needed. Please look into this issue.,Safety and Security,CRITICAL,en,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00379,Hostel block notice board squeak,Hostel wing bulletin glass door oil veyali.,Hostel,LOW,te_rom,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00144,Overhead tank dry zero drinking water,Overhead tank dry zero drinking water. Attention needed — drinking water coolers and washroom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00337,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00497,నోటీసు అద్దాల పెట్టె తాళం కదలట్లేదు,కారిడార్ నోటీసు గ్లాసు కేసు కొంచెం సర్దాలి.,Other,LOW,te,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00418,Reading carrel lamp switch dead,Individual study desk lamp on quiet zone seat 14 does not turn on.,Library,MEDIUM,en,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00372,Hostel notice board hinge squeak sound,Since yesterday morning: minor maintenance check lo fix chesthe baguntundi.,Hostel,LOW,mixed,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00215,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi. Please look into this issue.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00161,తాగునీరు మరియు వాష్‌రూమ్‌లలో నీరు లేదు,ట్యాంకు ఖాళీ అవ్వడంతో తాగునీటి కూలర్లలో చుక్క నీరు రావడం లేదు.,Water Supply,HIGH,te,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00326,Canteen spoons basket empty undi,Counter side spoon stand refill cheyali.,Canteen,LOW,te_rom,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00288,డోర్ క్లోజర్ ఆయిల్ కారుతోంది,పై డోర్ క్లోజర్ నుండి నూనె కారి తలుపు వేగంగా పడుతోంది.,Infrastructure,MEDIUM,te,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00095,Soldering station iron tip oxidized,Urgent check requested: electronics soldering iron fails to reach 350C melt temperature for PCB labs. Please look into this issue.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00458,Urgent harassment and threat report,In second floor students ni corner chesi threaten chesaru immediate security action kavali.,Safety and Security,CRITICAL,mixed,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00378,హాస్టల్ బోర్డు తలుపు శబ్దం,హాస్టల్ బోర్డు తలుపు శబ్దం. బ్లాక్ బి హాస్టల్ నోటీసు బోర్డు తలుపు కీచుమని శబ్దం చేస్తోంది.,Hostel,LOW,te,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00082,Smartboard touch calibration off,Interactive flat panel registers pen touches three inches away from the tip. Requesting inspection at earliest.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00124,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00146,Water coolers lo assalu drinking water ledu,Block water tank dry ayyi taps and coolers lo zero supply undi.,Water Supply,HIGH,te_rom,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00172,Overhead tank dry zero drinking water,Attention needed — drinking water coolers and washrom overhead supply completely empty since 9 AM.,Water Supply,HIGH,en,water_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00365,Hostel corridor notice board glass dusty,Attention needed — block B dorm bulletin cabinet hinges squeak when wardens open it.,Hostel,LOW,en,host_s1,c360-synth-2026.1_synthetic_split_val
+VAL-00508,Notice glass showcase key misplaced,Department corridor display case sliding glass needs spare latch alignment.,Other,LOW,en,oth_x2,c360-synth-2026.1_synthetic_split_val
+VAL-00125,Soldering iron heat avvatledu,Soldering iron heat avvatledu. PCB bench station iron heat sarigga ledu solder melt kavatledu.,Laboratory Equipment,MEDIUM,te_rom,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00031,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00019,UPS backup power cut lo off aindi,Current poyinappudu inverter backup Assalu ravatledu. Please verify.,Electrical,HIGH,te_rom,elec_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00107,Soldering station iron tip oxidized,Soldering station iron tip oxidized. In second floor electronics soldering iron fails to reach 350C melt temperature for PCB labs.,Laboratory Equipment,MEDIUM,en,lab_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00232,Notice board side bracket bend aindi,Pinboard wall nundi konchem bayataki vachindi. Kindly send maintenance soon.,Classroom Furniture,MEDIUM,te_rom,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00469,Harassment mariyu physical threat incident,Parking lane deggara threatening behavior jarigindi urgent safety officer intervention kavali.,Safety and Security,CRITICAL,te_rom,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00226,Missing acoustic pinboard frame screw,Classroom notice display board leans off plasterboard due to two bent brackets. Requesting inspection at earliest.,Classroom Furniture,MEDIUM,en,furn_s8,c360-synth-2026.1_synthetic_split_val
+VAL-00423,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది,లైబ్రరీ కంప్యూటర్ హ్యాంగ్ అయింది. పుస్తకాలు వెతికే ఓపాక్ టెర్మినల్ తెర ఆగిపోయి కదలడం లేదు.,Library,MEDIUM,te,lib_s2,c360-synth-2026.1_synthetic_split_val
+VAL-00464,వేధింపు మరియు బెదిరింపు ఘటన,"పార్కింగ్ దారిలో వేధింపులు మరియు బెదిరింపులు జరిగాయి, వెంటనే సెక్యూరిటీ చర్య తీసుకోవాలి.",Safety and Security,CRITICAL,te,safe_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00058,Smartboard touch calibration off,In second floor interactive flat panel registers pen touches three inches away from the tip. Please look into this issue.,IT and Internet,MEDIUM,en,it_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00219,Washroom drain block ayyi bad smell,3rd floor toilet floor lo dirty water nilichipoyi chala stink vasthondi.,Cleanliness and Sanitation,HIGH,te_rom,clean_s3,c360-synth-2026.1_synthetic_split_val
+VAL-00317,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00325,స్పూన్ల బుట్ట ఖాళీగా ఉంది,కౌంటర్ పక్కన స్పూన్ల ట్రే నింపడం మర్చిపోయారు.,Canteen,LOW,te,cant_s7,c360-synth-2026.1_synthetic_split_val
+VAL-00309,Door hydraulic closer oil leak,Door slow ga close kakunda gattiga slam avthondi.,Infrastructure,MEDIUM,te_rom,infra_s6,c360-synth-2026.1_synthetic_split_val
+VAL-00120,సోల్డరింగ్ ఐరన్ వేడెక్కడం లేదు,ఎలక్ట్రానిక్స్ బెంచ్ సోల్డరింగ్ ఐరన్ 350 డిగ్రీల వరకు వేడెక్కక లెడ్ కరగడం లేదు.,Laboratory Equipment,MEDIUM,te,lab_s6,c360-synth-2026.1_synthetic_split_val

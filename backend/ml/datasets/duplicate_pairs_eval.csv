@@ -1,0 +1,161 @@
+pair_id,text_a,text_b,is_duplicate,language
+PAIR-0001,Lab projector not showing display. Ceiling projector stays blank with green light over HDMI.,Classroom projector display blank. Projector powers on in classroom but HDMI screen shows no signal.,1,en
+PAIR-0002,Ceiling fan not working in row 2. Middle classroom fan switched on but blades stay still.,Classroom fan is not rotating. Fan above second row refuses to spin even at speed 5.,1,en
+PAIR-0003,Lab internet Wi-Fi disconnected. None of the lab systems have Ethernet or Wi-Fi access.,Lab internet down across PCs. All workstation computers in laboratory show no internet connection.,1,en
+PAIR-0004,Drinking water cooler tap leaking. Cold water dispenser spout drips continuously on floor tiles.,Water cooler faucet constantly dripping. Dispenser cold tap leaks steady stream onto hallway tiles.,1,en
+PAIR-0005,Washroom sink drain clogged bad odor. Water stagnant in washroom floor drain creating foul smell.,Blocked washroom drain stinking. Floor drain inside restroom is clogged leaving dirty smelly water.,1,en
+PAIR-0006,Main circuit breaker keeps tripping. Wing electrical MCB trips every ten minutes shutting lights.,Repeated breaker trip cutting wing power. Distribution board breaker trips frequently causing room power loss.,1,en
+PAIR-0007,Classroom door wooden latch broken. Door bolt snapped and wind slams wooden door.,Broken lock bolt on classroom door. Main classroom door does not latch because lock bolt snapped.,1,en
+PAIR-0008,Fume hood blower fan stopped working. Chemistry exhaust suction fan dead and fumes remain inside lab.,Chemistry lab fume hood suction failed. Fume hood exhaust does not pull solvent vapors out of lab.,1,en
+PAIR-0009,Lab lo internet work avvatledu. All systems lo Ethernet connection ravatledu.,Lab lo Wi-Fi and internet assalu ravatledu. Coding systems annitilo network connection disconnect aindi.,1,te_rom
+PAIR-0010,Classroom bench iron leg broken. Two-seater student desk steel weld snapped on rear frame.,Broken steel leg on student bench. Student desk frame weld broke causing bench to tilt back.,1,en
+PAIR-0011,AC cooling stopped warm air. Classroom air conditioner blows warm humid air instead of cold.,Split AC not cooling blows hot air. Room split unit outdoor fan runs noisy but air stays warm.,1,en
+PAIR-0012,Switchboard sparks and burning smell. Plug socket sparking with burning plastic odor.,Electrical sparks near entrance switchboard. Live wire sparks emitted from wall outlet with smoke odor.,1,en
+PAIR-0013,Library central reading room AC failed. Reading hall warm and humid after AC airflow stopped.,Reading hall air conditioning down. Library study hall AC vents stopped blowing cool air.,1,en
+PAIR-0014,Hostel hot water geyser tripping. Morning dorm geyser fails leaving cold shower water.,Hostel solar boiler not heating water. Bath block water heater trips so zero hot water arrives.,1,en
+PAIR-0015,Canteen food sour spoiled quality. Afternoon canteen food tasted fermented and stale.,Spoiled stale snacks served in canteen. Canteen lunch items tasted sour with poor food hygiene.,1,en
+PAIR-0016,Staircase step granite tile loose. Cracked stair edge tile rocks when stepped on.,Broken loose tile on stairwell step. Stair tread nosing tile shifted creating trip hazard.,1,en
+PAIR-0017,OPAC library search screen frozen. Reference book lookup PC locked up completely.,Library catalog kiosk unresponsive. OPAC search terminal freezes and ignores mouse clicks.,1,en
+PAIR-0018,Microscope coarse focus jammed. Compound microscope stage knob stuck tight.,Optical microscope focus mechanism stuck. Cannot adjust coarse focus knob on lab microscope.,1,en
+PAIR-0019,Whiteboard wall mount bracket cracked. Board heavy frame pulling loose from top plaster wall.,Loose wall anchor on classroom whiteboard. Top brackets tearing out letting whiteboard sag dangerously.,1,en
+PAIR-0020,RO purifier filter red indicator. Water filter beeping red warning with metallic water taste.,Purifier red TDS alarm beeping. Drinking RO unit shows red cartridge light and odd taste.,1,en
+PAIR-0021,Lab fan not rotating. Ceiling fan above seat 4 stays off.,Lab Ethernet port offline. Workstation RJ45 network cable shows no internet link.,0,en
+PAIR-0022,Classroom projector blank HDMI. Screen shows no signal from instructor laptop.,Classroom desk hinge broken. Row 4 student desk plank broke off steel bracket.,0,en
+PAIR-0023,Drinking water cooler dripping. Dispenser spout tap leaks water onto floor.,Drinking water cooler power cord loose. Cooler wall electrical socket sparks unless plugged tight.,0,en
+PAIR-0024,Washroom soap dispenser empty. Liquid handwash bottle missing beside sink.,Washroom overhead bulb burned out. Restroom entrance LED ceiling light stays completely dark.,0,en
+PAIR-0025,Canteen billing printer jammed. Token printer stalls during lunch hour rush.,Canteen exhaust chimney smoky. Kitchen hood stopped extracting oil smoke into dining room.,0,en
+PAIR-0026,Library OPAC kiosk screen frozen. Catalog search PC refuses keyboard input.,Library silent zone AC off. Reading hall ceiling AC stopped blowing cool air.,0,en
+PAIR-0027,Hostel study bulb fused. Desk tube light inside dorm 204 burned out.,Hostel geyser pipe giving shock. Touching bathroom metal faucet causes mild electric shock.,0,en
+PAIR-0028,Oscilloscope Channel B noisy. Digital storage oscilloscope shows distorted waveform.,CNC workshop lathe chuck error. Workshop lathe machine stops with fault E04 interlock.,0,en
+PAIR-0029,Main door latch snapped. Wooden classroom door refuses to latch closed.,Roof ceiling slab rain leak. Monsoon seepage dripping water down back wall.,0,en
+PAIR-0030,Keyboard spacebar key stuck. PC 14 keyboard spacebar hard to press.,Monitor display power flickering. PC 14 LCD screen turns black every two minutes.,0,en
+PAIR-0031,Switchboard sparks flying. Live wire emitting sparks with burning odor.,Corridor dustbin overflowing. Dry waste paper basket by staircase needs emptying.,0,en
+PAIR-0032,Parking lane paint faded. Bike bay lines washed off near gate.,Security rear floodlight off. Outer gate pathway completely dark after 7 PM.,0,en
+PAIR-0033,Soldering iron fails to heat. Workbench soldering tip stays cold.,Chemistry fume hood off. Lab exhaust blower motor stopped extracting fumes.,0,en
+PAIR-0034,Student bench wobble screw. Row 2 desk shakes while writing notes.,Smartboard pen touch shifted. Interactive board registers touch away from tip.,0,en
+PAIR-0035,Hostel washing machine UE error. Common laundry washer fails spin drain.,Hostel bunk ladder weld loose. Upper cot access rung broke on right bracket.,0,en
+PAIR-0036,Shuttle timetable outdated. Transport board displays previous semester timing.,Badminton net cord snapped. Sports court center net tore across middle.,0,en
+PAIR-0037,Roof rainwater dripping hallway. Water dripping through hallway plaster crack.,Whiteboard dry erase smudges. Board surface stained from permanent ink.,0,en
+PAIR-0038,Lab lo internet work avvatledu. LAN cable disconnect ayyi network ravatledu.,Lab lo fan assalu tiragatledu. Switch on chesina overhead fan rotate avvatledu.,0,te_rom
+PAIR-0039,RFID gate alarm false beeping. Checked-out books trigger exit gate buzzer.,Study table power strip dead. Center floor outlet box has zero voltage for laptops.,0,en
+PAIR-0040,CCTV dome camera rotated wrong. Corridor dome lens faces wall instead of aisle.,First-aid box missing bandages. Workshop wall medical kit completely out of stock.,0,en
+PAIR-0041,Lab projector not showing display. Ceiling projector stays blank with green light over HDMI. In block B.,Classroom projector display blank. Projector powers on in classroom but HDMI screen shows no signal. Block B floor 2.,1,en
+PAIR-0042,Ceiling fan not working in row 2. Middle classroom fan switched on but blades stay still. In block B.,Classroom fan is not rotating. Fan above second row refuses to spin even at speed 5. Block B floor 2.,1,en
+PAIR-0043,Lab internet Wi-Fi disconnected. None of the lab systems have Ethernet or Wi-Fi access. In block B.,Lab internet down across PCs. All workstation computers in laboratory show no internet connection. Block B floor 2.,1,en
+PAIR-0044,Drinking water cooler tap leaking. Cold water dispenser spout drips continuously on floor tiles. In block B.,Water cooler faucet constantly dripping. Dispenser cold tap leaks steady stream onto hallway tiles. Block B floor 2.,1,en
+PAIR-0045,Washroom sink drain clogged bad odor. Water stagnant in washroom floor drain creating foul smell. In block B.,Blocked washroom drain stinking. Floor drain inside restroom is clogged leaving dirty smelly water. Block B floor 2.,1,en
+PAIR-0046,Main circuit breaker keeps tripping. Wing electrical MCB trips every ten minutes shutting lights. In block B.,Repeated breaker trip cutting wing power. Distribution board breaker trips frequently causing room power loss. Block B floor 2.,1,en
+PAIR-0047,Classroom door wooden latch broken. Door bolt snapped and wind slams wooden door. In block B.,Broken lock bolt on classroom door. Main classroom door does not latch because lock bolt snapped. Block B floor 2.,1,en
+PAIR-0048,Fume hood blower fan stopped working. Chemistry exhaust suction fan dead and fumes remain inside lab. In block B.,Chemistry lab fume hood suction failed. Fume hood exhaust does not pull solvent vapors out of lab. Block B floor 2.,1,en
+PAIR-0049,Lab lo internet work avvatledu. All systems lo Ethernet connection ravatledu. In block B.,Lab lo Wi-Fi and internet assalu ravatledu. Coding systems annitilo network connection disconnect aindi. Block B floor 2.,1,te_rom
+PAIR-0050,Classroom bench iron leg broken. Two-seater student desk steel weld snapped on rear frame. In block B.,Broken steel leg on student bench. Student desk frame weld broke causing bench to tilt back. Block B floor 2.,1,en
+PAIR-0051,AC cooling stopped warm air. Classroom air conditioner blows warm humid air instead of cold. In block B.,Split AC not cooling blows hot air. Room split unit outdoor fan runs noisy but air stays warm. Block B floor 2.,1,en
+PAIR-0052,Switchboard sparks and burning smell. Plug socket sparking with burning plastic odor. In block B.,Electrical sparks near entrance switchboard. Live wire sparks emitted from wall outlet with smoke odor. Block B floor 2.,1,en
+PAIR-0053,Library central reading room AC failed. Reading hall warm and humid after AC airflow stopped. In block B.,Reading hall air conditioning down. Library study hall AC vents stopped blowing cool air. Block B floor 2.,1,en
+PAIR-0054,Hostel hot water geyser tripping. Morning dorm geyser fails leaving cold shower water. In block B.,Hostel solar boiler not heating water. Bath block water heater trips so zero hot water arrives. Block B floor 2.,1,en
+PAIR-0055,Canteen food sour spoiled quality. Afternoon canteen food tasted fermented and stale. In block B.,Spoiled stale snacks served in canteen. Canteen lunch items tasted sour with poor food hygiene. Block B floor 2.,1,en
+PAIR-0056,Staircase step granite tile loose. Cracked stair edge tile rocks when stepped on. In block B.,Broken loose tile on stairwell step. Stair tread nosing tile shifted creating trip hazard. Block B floor 2.,1,en
+PAIR-0057,OPAC library search screen frozen. Reference book lookup PC locked up completely. In block B.,Library catalog kiosk unresponsive. OPAC search terminal freezes and ignores mouse clicks. Block B floor 2.,1,en
+PAIR-0058,Microscope coarse focus jammed. Compound microscope stage knob stuck tight. In block B.,Optical microscope focus mechanism stuck. Cannot adjust coarse focus knob on lab microscope. Block B floor 2.,1,en
+PAIR-0059,Whiteboard wall mount bracket cracked. Board heavy frame pulling loose from top plaster wall. In block B.,Loose wall anchor on classroom whiteboard. Top brackets tearing out letting whiteboard sag dangerously. Block B floor 2.,1,en
+PAIR-0060,RO purifier filter red indicator. Water filter beeping red warning with metallic water taste. In block B.,Purifier red TDS alarm beeping. Drinking RO unit shows red cartridge light and odd taste. Block B floor 2.,1,en
+PAIR-0061,Lab fan not rotating. Ceiling fan above seat 4 stays off. In block B.,Lab Ethernet port offline. Workstation RJ45 network cable shows no internet link. Block B floor 2.,0,en
+PAIR-0062,Classroom projector blank HDMI. Screen shows no signal from instructor laptop. In block B.,Classroom desk hinge broken. Row 4 student desk plank broke off steel bracket. Block B floor 2.,0,en
+PAIR-0063,Drinking water cooler dripping. Dispenser spout tap leaks water onto floor. In block B.,Drinking water cooler power cord loose. Cooler wall electrical socket sparks unless plugged tight. Block B floor 2.,0,en
+PAIR-0064,Washroom soap dispenser empty. Liquid handwash bottle missing beside sink. In block B.,Washroom overhead bulb burned out. Restroom entrance LED ceiling light stays completely dark. Block B floor 2.,0,en
+PAIR-0065,Canteen billing printer jammed. Token printer stalls during lunch hour rush. In block B.,Canteen exhaust chimney smoky. Kitchen hood stopped extracting oil smoke into dining room. Block B floor 2.,0,en
+PAIR-0066,Library OPAC kiosk screen frozen. Catalog search PC refuses keyboard input. In block B.,Library silent zone AC off. Reading hall ceiling AC stopped blowing cool air. Block B floor 2.,0,en
+PAIR-0067,Hostel study bulb fused. Desk tube light inside dorm 204 burned out. In block B.,Hostel geyser pipe giving shock. Touching bathroom metal faucet causes mild electric shock. Block B floor 2.,0,en
+PAIR-0068,Oscilloscope Channel B noisy. Digital storage oscilloscope shows distorted waveform. In block B.,CNC workshop lathe chuck error. Workshop lathe machine stops with fault E04 interlock. Block B floor 2.,0,en
+PAIR-0069,Main door latch snapped. Wooden classroom door refuses to latch closed. In block B.,Roof ceiling slab rain leak. Monsoon seepage dripping water down back wall. Block B floor 2.,0,en
+PAIR-0070,Keyboard spacebar key stuck. PC 14 keyboard spacebar hard to press. In block B.,Monitor display power flickering. PC 14 LCD screen turns black every two minutes. Block B floor 2.,0,en
+PAIR-0071,Switchboard sparks flying. Live wire emitting sparks with burning odor. In block B.,Corridor dustbin overflowing. Dry waste paper basket by staircase needs emptying. Block B floor 2.,0,en
+PAIR-0072,Parking lane paint faded. Bike bay lines washed off near gate. In block B.,Security rear floodlight off. Outer gate pathway completely dark after 7 PM. Block B floor 2.,0,en
+PAIR-0073,Soldering iron fails to heat. Workbench soldering tip stays cold. In block B.,Chemistry fume hood off. Lab exhaust blower motor stopped extracting fumes. Block B floor 2.,0,en
+PAIR-0074,Student bench wobble screw. Row 2 desk shakes while writing notes. In block B.,Smartboard pen touch shifted. Interactive board registers touch away from tip. Block B floor 2.,0,en
+PAIR-0075,Hostel washing machine UE error. Common laundry washer fails spin drain. In block B.,Hostel bunk ladder weld loose. Upper cot access rung broke on right bracket. Block B floor 2.,0,en
+PAIR-0076,Shuttle timetable outdated. Transport board displays previous semester timing. In block B.,Badminton net cord snapped. Sports court center net tore across middle. Block B floor 2.,0,en
+PAIR-0077,Roof rainwater dripping hallway. Water dripping through hallway plaster crack. In block B.,Whiteboard dry erase smudges. Board surface stained from permanent ink. Block B floor 2.,0,en
+PAIR-0078,Lab lo internet work avvatledu. LAN cable disconnect ayyi network ravatledu. In block B.,Lab lo fan assalu tiragatledu. Switch on chesina overhead fan rotate avvatledu. Block B floor 2.,0,te_rom
+PAIR-0079,RFID gate alarm false beeping. Checked-out books trigger exit gate buzzer. In block B.,Study table power strip dead. Center floor outlet box has zero voltage for laptops. Block B floor 2.,0,en
+PAIR-0080,CCTV dome camera rotated wrong. Corridor dome lens faces wall instead of aisle. In block B.,First-aid box missing bandages. Workshop wall medical kit completely out of stock. Block B floor 2.,0,en
+PAIR-0081,Internet connection lost in room 105. No campus Wi-Fi or LAN packets reaching desktops.,Campus network dead in 105. Desktop systems offline with zero network access.,1,en
+PAIR-0082,Restroom water supply completely dry. All washroom taps and cisterns have zero water.,No water inside washrooms. Second floor toilet supply taps completely empty.,1,en
+PAIR-0083,Switchboard sparks and smoke. Outlet plug box emitting sparks and burnt odor.,Socket sparking near doorway. Electrical socket throwing blue sparks with burning smell.,1,en
+PAIR-0084,Broken chair desk bolt. Row 3 classroom desk wobbles and shakes badly.,Loose bolts on row 3 bench. Student bench shakes whenever writing due to loose bolts.,1,en
+PAIR-0085,Classroom ceiling plaster cracked. Plaster falling from damp corridor beam slab.,Concrete plaster chunk fell. Chunk of ceiling plaster detached near stairwell beam.,1,en
+PAIR-0086,Canteen food spoiled sour smell. Lunch sambar smelled stale and fermented.,Stale spoiled food at canteen counter. Canteen served sour fermented food batch today.,1,en
+PAIR-0087,Hostel shower tap shocking students. Geyser earth leak gives shock on metal faucet.,Electric shock from hostel bath tap. Bath block faucet gives electric shock due to geyser wiring.,1,en
+PAIR-0088,Library AC stopped blowing cold. Reading zone feels warm with zero cool airflow.,Central library AC breakdown. Study hall air conditioner stopped cooling completely.,1,en
+PAIR-0089,Chemistry fume hood not sucking. Solvent fumes trapped because hood exhaust died.,Fume hood fan jammed off. Lab hood motor stopped drawing chemical vapors.,1,en
+PAIR-0090,Corridor flood from burst pipe. Overhead pipe snapped pouring water across walkway.,Broken supply elbow flooding hall. Pressurized pipe leak flooding corridor tiles.,1,en
+PAIR-0091,Ceiling fan noise squeaking. Overhead fan makes rhythmic clicking noise.,Ceiling projector lens blurry. Projector bulb focus looks blurry on whiteboard.,0,en
+PAIR-0092,Toilet drain choked. Washroom drain clogged with standing water.,Drinking water cooler warm. Water dispenser water tastes lukewarm not cold.,0,en
+PAIR-0093,Canteen spoons empty. Cutlery stand ran out of clean spoons.,Canteen microwave door broken. Counter microwave oven latch snapped shut.,0,en
+PAIR-0094,Dorm window net torn. Mosquito mesh ripped letting bugs inside.,Dorm wardrobe door missing key. Hostel locker steel latch broken open.,0,en
+PAIR-0095,Fire extinguisher red zero. CO2 fire cylinder gauge shows empty.,CCTV camera lens dusty. Lobby dome camera image looks hazy from dust.,0,en
+PAIR-0096,OPAC monitor dead. Catalog PC power indicator stays dark.,Library book cart wheel noisy. Steel book cart castor squeaks loudly.,0,en
+PAIR-0097,Classroom bench laminate peeled. Corner Formica lifting slightly.,Podium mic battery low. Wireless collar microphone blinks low battery.,0,en
+PAIR-0098,Lab oscilloscope faulty. Channel B trace stuck flat line.,Burette stand clamp missing. Titration stand jaw screw missing.,0,en
+PAIR-0099,Corridor paint bubbling. White wall paint flaking slowly.,Bicycle rack bar bent. Parking steel frame bar bent outward.,0,en
+PAIR-0100,Clock battery dead. Analog wall clock stuck at 10:15.,Suggestion box lock missing. Feedback dropbox has no padlock.,0,en
+PAIR-0101,No campus Wi-Fi or LAN packets reaching desktops. (Internet connection lost in room 105),Campus network dead in 105. Desktop systems offline with zero network access.,1,en
+PAIR-0102,All washroom taps and cisterns have zero water. (Restroom water supply completely dry),No water inside washrooms. Second floor toilet supply taps completely empty.,1,en
+PAIR-0103,Outlet plug box emitting sparks and burnt odor. (Switchboard sparks and smoke),Socket sparking near doorway. Electrical socket throwing blue sparks with burning smell.,1,en
+PAIR-0104,Row 3 classroom desk wobbles and shakes badly. (Broken chair desk bolt),Loose bolts on row 3 bench. Student bench shakes whenever writing due to loose bolts.,1,en
+PAIR-0105,Plaster falling from damp corridor beam slab. (Classroom ceiling plaster cracked),Concrete plaster chunk fell. Chunk of ceiling plaster detached near stairwell beam.,1,en
+PAIR-0106,Lunch sambar smelled stale and fermented. (Canteen food spoiled sour smell),Stale spoiled food at canteen counter. Canteen served sour fermented food batch today.,1,en
+PAIR-0107,Geyser earth leak gives shock on metal faucet. (Hostel shower tap shocking students),Electric shock from hostel bath tap. Bath block faucet gives electric shock due to geyser wiring.,1,en
+PAIR-0108,Reading zone feels warm with zero cool airflow. (Library AC stopped blowing cold),Central library AC breakdown. Study hall air conditioner stopped cooling completely.,1,en
+PAIR-0109,Solvent fumes trapped because hood exhaust died. (Chemistry fume hood not sucking),Fume hood fan jammed off. Lab hood motor stopped drawing chemical vapors.,1,en
+PAIR-0110,Overhead pipe snapped pouring water across walkway. (Corridor flood from burst pipe),Broken supply elbow flooding hall. Pressurized pipe leak flooding corridor tiles.,1,en
+PAIR-0111,Overhead fan makes rhythmic clicking noise.,Ceiling projector lens blurry. Projector bulb focus looks blurry on whiteboard.,0,en
+PAIR-0112,Washroom drain clogged with standing water.,Drinking water cooler warm. Water dispenser water tastes lukewarm not cold.,0,en
+PAIR-0113,Cutlery stand ran out of clean spoons.,Canteen microwave door broken. Counter microwave oven latch snapped shut.,0,en
+PAIR-0114,Mosquito mesh ripped letting bugs inside.,Dorm wardrobe door missing key. Hostel locker steel latch broken open.,0,en
+PAIR-0115,CO2 fire cylinder gauge shows empty.,CCTV camera lens dusty. Lobby dome camera image looks hazy from dust.,0,en
+PAIR-0116,Catalog PC power indicator stays dark.,Library book cart wheel noisy. Steel book cart castor squeaks loudly.,0,en
+PAIR-0117,Corner Formica lifting slightly.,Podium mic battery low. Wireless collar microphone blinks low battery.,0,en
+PAIR-0118,Channel B trace stuck flat line.,Burette stand clamp missing. Titration stand jaw screw missing.,0,en
+PAIR-0119,White wall paint flaking slowly.,Bicycle rack bar bent. Parking steel frame bar bent outward.,0,en
+PAIR-0120,Analog wall clock stuck at 10:15.,Suggestion box lock missing. Feedback dropbox has no padlock.,0,en
+PAIR-0121,No campus Wi-Fi or LAN packets reaching desktops. (Internet connection lost in room 105),Desktop systems offline with zero network access.,1,en
+PAIR-0122,All washroom taps and cisterns have zero water. (Restroom water supply completely dry),Second floor toilet supply taps completely empty.,1,en
+PAIR-0123,Outlet plug box emitting sparks and burnt odor. (Switchboard sparks and smoke),Electrical socket throwing blue sparks with burning smell.,1,en
+PAIR-0124,Row 3 classroom desk wobbles and shakes badly. (Broken chair desk bolt),Student bench shakes whenever writing due to loose bolts.,1,en
+PAIR-0125,Plaster falling from damp corridor beam slab. (Classroom ceiling plaster cracked),Chunk of ceiling plaster detached near stairwell beam.,1,en
+PAIR-0126,Lunch sambar smelled stale and fermented. (Canteen food spoiled sour smell),Canteen served sour fermented food batch today.,1,en
+PAIR-0127,Geyser earth leak gives shock on metal faucet. (Hostel shower tap shocking students),Bath block faucet gives electric shock due to geyser wiring.,1,en
+PAIR-0128,Reading zone feels warm with zero cool airflow. (Library AC stopped blowing cold),Study hall air conditioner stopped cooling completely.,1,en
+PAIR-0129,Solvent fumes trapped because hood exhaust died. (Chemistry fume hood not sucking),Lab hood motor stopped drawing chemical vapors.,1,en
+PAIR-0130,Overhead pipe snapped pouring water across walkway. (Corridor flood from burst pipe),Pressurized pipe leak flooding corridor tiles.,1,en
+PAIR-0131,Overhead fan makes rhythmic clicking noise.,Projector bulb focus looks blurry on whiteboard.,0,en
+PAIR-0132,Washroom drain clogged with standing water.,Water dispenser water tastes lukewarm not cold.,0,en
+PAIR-0133,Cutlery stand ran out of clean spoons.,Counter microwave oven latch snapped shut.,0,en
+PAIR-0134,Mosquito mesh ripped letting bugs inside.,Hostel locker steel latch broken open.,0,en
+PAIR-0135,CO2 fire cylinder gauge shows empty.,Lobby dome camera image looks hazy from dust.,0,en
+PAIR-0136,Catalog PC power indicator stays dark.,Steel book cart castor squeaks loudly.,0,en
+PAIR-0137,Corner Formica lifting slightly.,Wireless collar microphone blinks low battery.,0,en
+PAIR-0138,Channel B trace stuck flat line.,Titration stand jaw screw missing.,0,en
+PAIR-0139,White wall paint flaking slowly.,Parking steel frame bar bent outward.,0,en
+PAIR-0140,Analog wall clock stuck at 10:15.,Feedback dropbox has no padlock.,0,en
+PAIR-0141,No campus Wi-Fi or LAN packets reaching desktops. (Internet connection lost in room 105),Desktop systems offline with zero network access.,1,en
+PAIR-0142,All washroom taps and cisterns have zero water. (Restroom water supply completely dry),Second floor toilet supply taps completely empty.,1,en
+PAIR-0143,Outlet plug box emitting sparks and burnt odor. (Switchboard sparks and smoke),Electrical socket throwing blue sparks with burning smell.,1,en
+PAIR-0144,Row 3 classroom desk wobbles and shakes badly. (Broken chair desk bolt),Student bench shakes whenever writing due to loose bolts.,1,en
+PAIR-0145,Plaster falling from damp corridor beam slab. (Classroom ceiling plaster cracked),Chunk of ceiling plaster detached near stairwell beam.,1,en
+PAIR-0146,Lunch sambar smelled stale and fermented. (Canteen food spoiled sour smell),Canteen served sour fermented food batch today.,1,en
+PAIR-0147,Geyser earth leak gives shock on metal faucet. (Hostel shower tap shocking students),Bath block faucet gives electric shock due to geyser wiring.,1,en
+PAIR-0148,Reading zone feels warm with zero cool airflow. (Library AC stopped blowing cold),Study hall air conditioner stopped cooling completely.,1,en
+PAIR-0149,Solvent fumes trapped because hood exhaust died. (Chemistry fume hood not sucking),Lab hood motor stopped drawing chemical vapors.,1,en
+PAIR-0150,Overhead pipe snapped pouring water across walkway. (Corridor flood from burst pipe),Pressurized pipe leak flooding corridor tiles.,1,en
+PAIR-0151,Overhead fan makes rhythmic clicking noise.,Projector bulb focus looks blurry on whiteboard.,0,en
+PAIR-0152,Washroom drain clogged with standing water.,Water dispenser water tastes lukewarm not cold.,0,en
+PAIR-0153,Cutlery stand ran out of clean spoons.,Counter microwave oven latch snapped shut.,0,en
+PAIR-0154,Mosquito mesh ripped letting bugs inside.,Hostel locker steel latch broken open.,0,en
+PAIR-0155,CO2 fire cylinder gauge shows empty.,Lobby dome camera image looks hazy from dust.,0,en
+PAIR-0156,Catalog PC power indicator stays dark.,Steel book cart castor squeaks loudly.,0,en
+PAIR-0157,Corner Formica lifting slightly.,Wireless collar microphone blinks low battery.,0,en
+PAIR-0158,Channel B trace stuck flat line.,Titration stand jaw screw missing.,0,en
+PAIR-0159,White wall paint flaking slowly.,Parking steel frame bar bent outward.,0,en
+PAIR-0160,Analog wall clock stuck at 10:15.,Feedback dropbox has no padlock.,0,en

@@ -1,0 +1,69 @@
+{
+  "model_version": "c360-sklearn-v1.0.0",
+  "dataset_version": "c360-synth-2026.1",
+  "trained_at_utc": "2026-12-17T12:15:41.158219+00:00",
+  "random_seed": 42,
+  "train_samples": 2752,
+  "val_samples": 540,
+  "supported_categories": [
+    "Canteen",
+    "Classroom Furniture",
+    "Cleanliness and Sanitation",
+    "Electrical",
+    "Hostel",
+    "IT and Internet",
+    "Infrastructure",
+    "Laboratory Equipment",
+    "Library",
+    "Other",
+    "Safety and Security",
+    "Water Supply"
+  ],
+  "category_model": {
+    "selected_model_name": "LogisticRegression",
+    "calibration_note": "LogisticRegression provides calibrated multinomial probabilities; LinearSVC uses sigmoid CalibratedClassifierCV calibration.",
+    "validation_comparison": [
+      {
+        "model_name": "LogisticRegression",
+        "val_accuracy": 0.6093,
+        "val_macro_f1": 0.5976
+      },
+      {
+        "model_name": "CalibratedLinearSVC",
+        "val_accuracy": 0.5944,
+        "val_macro_f1": 0.5702
+      },
+      {
+        "model_name": "MultinomialNB",
+        "val_accuracy": 0.5815,
+        "val_macro_f1": 0.5715
+      }
+    ]
+  },
+  "priority_model": {
+    "selected_model_name": "CalibratedLinearSVC",
+    "validation_comparison": [
+      {
+        "model_name": "LogisticRegression",
+        "val_accuracy": 0.7481,
+        "val_macro_f1": 0.7983
+      },
+      {
+        "model_name": "CalibratedLinearSVC",
+        "val_accuracy": 0.7519,
+        "val_macro_f1": 0.8034
+      },
+      {
+        "model_name": "MultinomialNB",
+        "val_accuracy": 0.7352,
+        "val_macro_f1": 0.7853
+      }
+    ],
+    "features_used": "complaint title + description + non-sensitive facility_type (zero student PII)"
+  },
+  "duplicate_detector": {
+    "preferred_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "fallback_engine": "tfidf_fallback",
+    "fallback_features": "word (1,2) + char_wb (3,5) normalized TF-IDF cosine similarity"
+  }
+}
